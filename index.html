@@ -1,0 +1,946 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>豆花社区tv_短剧直播与创作者频道_豆花社区节目单</title>
+<meta name="description" content="豆花社区tv聚合短剧、直播与创作者频道节目单，提供新剧上线、主播排期、类型分类、观看顺序与社区讨论，适合追更短剧和关注直播排期的观众。">
+<meta name="keywords" content="短剧直播平台,创作者频道,节目单排期,微短剧推荐,社区弹幕讨论">
+<style>
+:root{
+  --bg:#0e1220;
+  --bg-soft:#151b2e;
+  --panel:#1a2138;
+  --panel-2:#212a45;
+  --line:#2c3757;
+  --text:#e8ecf7;
+  --text-dim:#a3adc7;
+  --text-mute:#7b85a1;
+  --brand:#ffb24a;
+  --brand-2:#ff7a59;
+  --accent:#4ad6c3;
+  --accent-2:#7c8cff;
+  --radius:14px;
+  --radius-sm:9px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+  --maxw:1320px;
+  --ann-h:40px;
+  --head-h:64px;
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:
+    radial-gradient(1200px 600px at 80% -10%,rgba(124,140,255,.18),transparent 60%),
+    radial-gradient(900px 500px at 0% 0%,rgba(255,178,74,.12),transparent 55%),
+    var(--bg);
+  color:var(--text);font-family:var(--font);line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+button{font-family:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px}
+[id]{scroll-margin-top:calc(var(--ann-h) + var(--head-h) + 14px)}
+
+/* 吸顶公告条 */
+.announce{
+  position:sticky;top:0;z-index:60;height:var(--ann-h);
+  background:linear-gradient(90deg,#2a1a0e,#3a2210 40%,#241a2e);
+  border-bottom:1px solid rgba(255,178,74,.28);
+  display:flex;align-items:center;font-size:13px;color:#ffd9a3;
+  overflow:hidden;
+}
+.announce .wrap{display:flex;align-items:center;gap:14px;width:100%}
+.announce .dot{width:7px;height:7px;border-radius:50%;background:var(--brand-2);box-shadow:0 0 0 4px rgba(255,122,89,.18);flex:none}
+.announce strong{color:#fff;font-weight:600}
+.announce .ann-list{display:flex;gap:26px;overflow:hidden;white-space:nowrap;mask-image:linear-gradient(90deg,#000 88%,transparent)}
+.announce .ann-list span{opacity:.92}
+.announce .ann-list span b{color:var(--brand);font-weight:600}
+
+/* 页头 */
+.header{
+  position:sticky;top:var(--ann-h);z-index:55;height:var(--head-h);
+  background:rgba(14,18,32,.86);backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.header .wrap{display:flex;align-items:center;gap:22px;height:100%}
+.brand{display:flex;align-items:center;gap:10px;flex:none}
+.brand .logo{width:34px;height:34px;flex:none}
+.brand .bn{font-size:17px;font-weight:800;letter-spacing:.5px;white-space:nowrap}
+.brand .bn em{font-style:normal;color:var(--brand)}
+.nav{display:flex;gap:4px;flex:1;overflow-x:auto;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{padding:7px 11px;border-radius:8px;font-size:14px;color:var(--text-dim);white-space:nowrap;transition:.18s}
+.nav a:hover{background:var(--panel-2);color:var(--text)}
+.head-actions{display:flex;gap:8px;align-items:center;flex:none}
+.search{
+  display:flex;align-items:center;gap:6px;background:var(--panel);border:1px solid var(--line);
+  border-radius:10px;padding:5px 10px;
+}
+.search input{background:none;border:0;color:var(--text);font-size:13px;width:132px;outline:none}
+.search input::placeholder{color:var(--text-mute)}
+.btn{display:inline-flex;align-items:center;gap:6px;border-radius:10px;padding:8px 15px;font-size:14px;font-weight:600;border:1px solid transparent;cursor:pointer;transition:.18s}
+.btn-primary{background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#221305}
+.btn-primary:hover{filter:brightness(1.08)}
+.btn-ghost{background:transparent;border-color:var(--line);color:var(--text-dim)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+.menu-btn{display:none;background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:9px;width:38px;height:36px;align-items:center;justify-content:center;cursor:pointer}
+
+/* 首屏 */
+.hero{padding:46px 0 40px;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.hero-tag{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--accent);background:rgba(74,214,195,.1);border:1px solid rgba(74,214,195,.3);padding:4px 12px;border-radius:20px;margin-bottom:16px}
+.hero h1{font-size:44px;letter-spacing:1px;margin-bottom:16px}
+.hero h1 em{font-style:normal;background:linear-gradient(100deg,var(--brand),var(--brand-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{color:var(--text-dim);font-size:15.5px;max-width:520px;margin-bottom:22px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:24px}
+.hero-stats{display:flex;gap:30px;flex-wrap:wrap}
+.hero-stats div{display:flex;flex-direction:column}
+.hero-stats b{font-size:22px;color:var(--brand);font-weight:800}
+.hero-stats span{font-size:12.5px;color:var(--text-mute)}
+.hero-art{position:relative;aspect-ratio:1/1;max-width:420px;margin-left:auto;width:100%}
+.hero-art svg{width:100%;height:100%}
+.float-card{
+  position:absolute;background:rgba(26,33,56,.9);border:1px solid var(--line);border-radius:12px;
+  padding:9px 13px;font-size:12.5px;box-shadow:var(--shadow);backdrop-filter:blur(6px);
+}
+.float-card b{color:var(--accent);display:block;font-size:13px}
+.fc1{top:6%;right:-4%}
+.fc2{bottom:10%;left:-6%}
+.fc3{bottom:38%;right:-8%}
+
+/* 布局 */
+.layout{display:grid;grid-template-columns:186px minmax(0,1fr) 248px;gap:26px;padding-bottom:60px}
+.side-left,.side-right{position:sticky;top:calc(var(--ann-h) + var(--head-h) + 18px);align-self:start;max-height:calc(100vh - var(--ann-h) - var(--head-h) - 30px);overflow-y:auto;scrollbar-width:thin}
+.side-left::-webkit-scrollbar,.side-right::-webkit-scrollbar{width:5px}
+.side-left::-webkit-scrollbar-thumb,.side-right::-webkit-scrollbar-thumb{background:var(--line);border-radius:4px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+.panel + .panel{margin-top:16px}
+.panel h3{font-size:13px;color:var(--text-mute);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:12px;font-weight:700}
+.chan-list a{display:flex;align-items:center;justify-content:space-between;padding:8px 10px;border-radius:8px;font-size:14px;color:var(--text-dim);transition:.15s}
+.chan-list a:hover{background:var(--panel-2);color:var(--text)}
+.chan-list a .num{font-size:11px;color:var(--text-mute);background:var(--bg-soft);padding:1px 7px;border-radius:20px}
+
+.main{min-width:0}
+.section{margin-bottom:38px}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:18px;border-bottom:1px solid var(--line);padding-bottom:12px}
+.sec-head h2{font-size:22px;display:flex;align-items:center;gap:10px}
+.sec-head h2::before{content:"";width:4px;height:20px;border-radius:3px;background:linear-gradient(var(--brand),var(--brand-2))}
+.sec-head .more{font-size:13px;color:var(--text-mute);white-space:nowrap}
+.sec-head .more:hover{color:var(--accent)}
+.sec-desc{font-size:13.5px;color:var(--text-mute);margin:-8px 0 16px}
+
+/* 概览 */
+.overview{background:var(--bg-soft);border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px;font-size:15px;color:var(--text-dim)}
+.overview p + p{margin-top:12px}
+.overview strong{color:var(--text)}
+
+/* 卡片网格 */
+.card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.2s}
+.card:hover{transform:translateY(-3px);border-color:rgba(255,178,74,.45);box-shadow:var(--shadow)}
+.card .thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--panel-2)}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:.3s}
+.card:hover .thumb img{transform:scale(1.05)}
+.card .badge{position:absolute;top:9px;left:9px;font-size:11px;background:rgba(14,18,32,.82);color:var(--brand);padding:2px 8px;border-radius:5px;border:1px solid rgba(255,178,74,.4)}
+.card .hot{position:absolute;bottom:9px;right:9px;font-size:11px;background:rgba(14,18,32,.82);color:var(--accent);padding:2px 8px;border-radius:5px}
+.card-body{padding:13px 14px 15px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body h4{font-size:15.5px}
+.card-body p{font-size:13px;color:var(--text-dim);line-height:1.6}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:11.5px;color:var(--text-dim);background:var(--bg-soft);border:1px solid var(--line);padding:1px 8px;border-radius:20px}
+.tag.accent{color:var(--accent);border-color:rgba(74,214,195,.35)}
+.card-meta{display:flex;align-items:center;justify-content:space-between;font-size:12px;color:var(--text-mute);margin-top:auto;padding-top:4px}
+.card-meta .score{color:var(--brand);font-weight:700}
+
+/* 动态列表 */
+.updates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.upd{display:flex;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);padding:11px 13px;align-items:flex-start;transition:.15s}
+.upd:hover{border-color:rgba(124,140,255,.5);background:var(--panel-2)}
+.upd .time{font-size:11.5px;color:var(--text-mute);flex:none;padding-top:2px;width:52px}
+.upd .body{min-width:0}
+.upd .body b{display:block;font-size:14px;margin-bottom:2px}
+.upd .body span{font-size:12.5px;color:var(--text-dim);display:block;line-height:1.55}
+.upd .body span em{font-style:normal;color:var(--accent)}
+
+/* 分类入口 */
+.cats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cat{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);padding:16px 14px;text-align:center;transition:.18s;cursor:pointer}
+.cat:hover{border-color:var(--brand);background:var(--panel-2)}
+.cat .ic{font-size:22px;display:block;margin-bottom:6px}
+.cat b{font-size:14.5px;display:block;margin-bottom:2px}
+.cat span{font-size:12px;color:var(--text-mute)}
+
+/* 深度解析 */
+.article{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:26px 28px;font-size:15px;color:var(--text-dim)}
+.article h3{color:var(--text);font-size:17px;margin:22px 0 9px;padding-left:11px;border-left:3px solid var(--brand)}
+.article h3:first-child{margin-top:0}
+.article p{margin-bottom:10px}
+.article strong{color:var(--text)}
+.article ul{margin:8px 0 12px;display:flex;flex-direction:column;gap:7px}
+.article ul li{padding-left:18px;position:relative;font-size:14.5px}
+.article ul li::before{content:"";position:absolute;left:4px;top:11px;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+
+/* 观看路径 */
+.paths{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:step}
+.path{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:20px;position:relative;counter-increment:step}
+.path::before{content:counter(step,decimal-leading-zero);position:absolute;top:14px;right:16px;font-size:28px;font-weight:800;color:rgba(124,140,255,.22)}
+.path h4{font-size:15.5px;margin-bottom:8px}
+.path p{font-size:13.5px;color:var(--text-dim)}
+.path .tag{margin-top:10px}
+
+/* FAQ */
+.faq details{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);margin-bottom:10px;overflow:hidden}
+.faq details[open]{border-color:rgba(255,178,74,.4)}
+.faq summary{list-style:none;cursor:pointer;padding:14px 18px;font-size:15px;font-weight:600;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:20px;color:var(--brand);font-weight:400;flex:none;transition:.2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq .ans{padding:0 18px 16px;font-size:14px;color:var(--text-dim);line-height:1.75}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cmt{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);padding:13px 15px}
+.cmt .cmt-top{display:flex;align-items:center;gap:9px;margin-bottom:7px}
+.avatar{width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,var(--accent-2),var(--accent));display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#0e1220;flex:none}
+.cmt .cmt-top b{font-size:13.5px}
+.cmt .cmt-top .star{font-size:11.5px;color:var(--brand);margin-left:auto}
+.cmt p{font-size:13.5px;color:var(--text-dim);line-height:1.65}
+
+/* 资讯 */
+.news-list{display:flex;flex-direction:column;gap:12px}
+.news{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.18s}
+.news:hover{border-color:rgba(74,214,195,.4)}
+.news .nimg{width:150px;height:100%;min-height:104px;object-fit:cover}
+.news .nbody{padding:13px 16px 13px 0;display:flex;flex-direction:column;gap:5px;justify-content:center}
+.news .ndate{font-size:12px;color:var(--text-mute)}
+.news h4{font-size:15px}
+.news p{font-size:13px;color:var(--text-dim)}
+
+/* 标签索引 */
+.tag-index{display:flex;flex-wrap:wrap;gap:9px}
+.tag-index a{font-size:13.5px;padding:6px 14px;border-radius:20px;background:var(--panel);border:1px solid var(--line);color:var(--text-dim);transition:.16s}
+.tag-index a:hover{color:var(--brand);border-color:var(--brand);background:var(--panel-2)}
+
+/* 榜单 */
+.rank{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.rank li{display:flex;align-items:center;gap:13px;padding:11px 16px;border-bottom:1px solid var(--line)}
+.rank li:last-child{border-bottom:0}
+.rank li:hover{background:var(--panel-2)}
+.rank .no{width:22px;font-weight:800;font-size:15px;color:var(--text-mute);text-align:center;flex:none}
+.rank li:nth-child(1) .no{color:var(--brand-2)}
+.rank li:nth-child(2) .no{color:var(--brand)}
+.rank li:nth-child(3) .no{color:var(--accent)}
+.rank .rname{font-size:14px;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rank .rtag{font-size:11.5px;color:var(--text-mute);flex:none}
+.rank .rval{font-size:12.5px;color:var(--accent);flex:none;width:58px;text-align:right}
+
+/* 右栏 */
+.hot-list li{display:flex;gap:10px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:13.5px}
+.hot-list li:last-child{border-bottom:0}
+.hot-list .idx{color:var(--brand);font-weight:800;font-size:13px;width:16px;flex:none}
+.hot-list .hl-name{color:var(--text-dim);line-height:1.5}
+.hot-list li:hover .hl-name{color:var(--text)}
+.schedule li{display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-bottom:1px dashed var(--line);font-size:13px}
+.schedule li:last-child{border-bottom:0}
+.schedule .st{color:var(--accent);flex:none;font-weight:600}
+.schedule .sn{color:var(--text-dim);text-align:right}
+.cta-box{background:linear-gradient(140deg,rgba(255,178,74,.16),rgba(124,140,255,.14));border:1px solid rgba(255,178,74,.3);border-radius:var(--radius);padding:18px}
+.cta-box h3{color:var(--brand);letter-spacing:0}
+.cta-box p{font-size:13px;color:var(--text-dim);margin-bottom:12px}
+.cta-box .btn{width:100%;justify-content:center}
+
+/* 页脚 */
+.footer{background:var(--bg-soft);border-top:1px solid var(--line);padding:44px 0 26px}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:32px;margin-bottom:32px}
+.foot-brand .brand{margin-bottom:12px}
+.foot-brand p{font-size:13.5px;color:var(--text-mute);max-width:300px}
+.foot-col h4{font-size:14px;margin-bottom:12px;color:var(--text)}
+.foot-col ul{display:flex;flex-direction:column;gap:8px}
+.foot-col a{font-size:13px;color:var(--text-mute)}
+.foot-col a:hover{color:var(--brand)}
+.foot-bottom{border-top:1px solid var(--line);padding-top:20px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12.5px;color:var(--text-mute)}
+.foot-bottom p{max-width:640px;line-height:1.7}
+
+/* 响应式 */
+@media(max-width:1120px){
+  .layout{grid-template-columns:minmax(0,1fr) 260px}
+  .side-left{display:none}
+  .hero .wrap{grid-template-columns:1fr}
+  .hero-art{max-width:340px;margin:0 auto}
+  .float-card{display:none}
+}
+@media(max-width:1024px){
+  .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cats{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .paths{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .nav{display:none}
+  .menu-btn{display:flex}
+  .nav.open{
+    display:flex;position:absolute;top:var(--head-h);left:0;right:0;background:var(--bg-soft);
+    border-bottom:1px solid var(--line);flex-direction:column;padding:10px 16px;gap:2px;max-height:70vh;overflow-y:auto;
+  }
+  .header{position:sticky}
+  .header .wrap{position:relative}
+}
+@media(max-width:760px){
+  :root{--ann-h:36px;--head-h:58px}
+  .wrap{padding:0 15px}
+  .announce{font-size:12px}
+  .announce .ann-list span:nth-child(n+2){display:none}
+  .search input{width:98px}
+  .hero{padding:30px 0 26px}
+  .hero h1{font-size:31px}
+  .hero p.lead{font-size:14.5px}
+  .hero-stats{gap:20px}
+  .layout{grid-template-columns:1fr;gap:0}
+  .side-right{position:static;max-height:none;overflow:visible;margin-top:34px}
+  .card-grid{grid-template-columns:1fr}
+  .updates{grid-template-columns:1fr}
+  .cats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .comments{grid-template-columns:1fr}
+  .news{grid-template-columns:110px minmax(0,1fr);gap:12px}
+  .news .nimg{width:110px}
+  .news .nbody{padding:11px 12px 11px 0}
+  .article{padding:20px 18px}
+  .foot-grid{grid-template-columns:1fr;gap:24px}
+  .sec-head h2{font-size:19px}
+  .head-actions .btn-ghost{display:none}
+}
+@media(max-width:400px){
+  .hero h1{font-size:27px}
+  .cats{grid-template-columns:1fr 1fr}
+  .search{display:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="announce">
+  <div class="wrap">
+    <span class="dot"></span>
+    <strong>今日更新</strong>
+    <div class="ann-list">
+      <span>《豆花巷口》第 12 集已上线 · <b>本周新增 9 部短剧</b></span>
+      <span>今晚 20:00 主播「阿豆」直播连麦答疑</span>
+      <span>创作者频道新增「竖屏悬疑」分类 27 条</span>
+    </div>
+  </div>
+</div>
+
+<!-- 吸顶页头 -->
+<header class="header">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="豆花社区tv 首页">
+      <svg class="logo" viewBox="0 0 40 40" aria-hidden="true">
+        <defs>
+          <linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#ffb24a"/>
+            <stop offset="1" stop-color="#ff7a59"/>
+          </linearGradient>
+        </defs>
+        <rect x="2" y="6" width="36" height="28" rx="8" fill="url(#lg1)"/>
+        <circle cx="14" cy="17" r="4" fill="#0e1220" opacity=".85"/>
+        <circle cx="26" cy="17" r="4" fill="#0e1220" opacity=".85"/>
+        <path d="M12 26c4 3 12 3 16 0" stroke="#0e1220" stroke-width="2.4" stroke-linecap="round" fill="none" opacity=".8"/>
+      </svg>
+      <span class="bn">豆花社区<em>tv</em></span>
+    </a>
+    <nav class="nav" id="mainNav" aria-label="主题导航">
+      <a href="#overview">频道概览</a>
+      <a href="#featured">精选短剧</a>
+      <a href="#updates">今日更新</a>
+      <a href="#categories">类型分类</a>
+      <a href="#deepdive">深度解析</a>
+      <a href="#guide">观看路径</a>
+      <a href="#faq">常见问答</a>
+      <a href="#comments">社区评论</a>
+      <a href="#news">相关资讯</a>
+      <a href="#rank">热度榜单</a>
+    </nav>
+    <div class="head-actions">
+      <div class="search">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#7b85a1" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" id="siteSearch" placeholder="搜剧名 / 主播" aria-label="站内搜索条目">
+      </div>
+      <a class="btn btn-ghost" href="#guide">观看指南</a>
+      <a class="btn btn-primary" href="#featured">立即追更</a>
+      <button class="menu-btn" id="menuBtn" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="hero-tag">竖屏短剧 · 直播排期 · 创作者频道</span>
+        <h1>豆花社区tv</h1>
+        <p class="lead">追更短剧、看直播排期、逛创作者频道。这里汇集每日上新的竖屏剧集与主播节目单，从悬疑到生活流，一站掌握今晚看什么。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#featured">看今日精选</a>
+          <a class="btn btn-ghost" href="#updates">查看更新动态</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>1,286</b><span>在架短剧</span></div>
+          <div><b>134</b><span>认证创作者</span></div>
+          <div><b>48</b><span>每日新增集数</span></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 400 400">
+          <defs>
+            <linearGradient id="ha1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#4ad6c3" stop-opacity=".85"/>
+              <stop offset="1" stop-color="#7c8cff" stop-opacity=".35"/>
+            </linearGradient>
+            <linearGradient id="ha2" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#ffb24a"/>
+              <stop offset="1" stop-color="#ff7a59"/>
+            </linearGradient>
+          </defs>
+          <circle cx="200" cy="200" r="150" fill="url(#ha1)" opacity=".22"/>
+          <circle cx="200" cy="200" r="110" fill="none" stroke="#2c3757" stroke-width="1.5"/>
+          <rect x="112" y="98" width="176" height="204" rx="22" fill="#151b2e" stroke="#2c3757" stroke-width="2"/>
+          <rect x="126" y="112" width="148" height="132" rx="12" fill="#1a2138"/>
+          <path d="M186 162l32 20-32 20z" fill="url(#ha2)"/>
+          <rect x="126" y="256" width="96" height="10" rx="5" fill="#2c3757"/>
+          <rect x="126" y="276" width="130" height="8" rx="4" fill="#212a45"/>
+          <circle cx="290" cy="120" r="26" fill="url(#ha2)" opacity=".9"/>
+          <path d="M282 120l6 6 12-13" stroke="#221305" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <div class="float-card fc1"><b>20:00</b>阿豆连麦直播</div>
+        <div class="float-card fc2"><b>更新至 12 集</b>豆花巷口</div>
+        <div class="float-card fc3"><b>9.2 分</b>雾港来信</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 三栏布局 -->
+  <div class="wrap">
+    <div class="layout">
+
+      <!-- 左频道索引 -->
+      <aside class="side-left">
+        <div class="panel">
+          <h3>频道索引</h3>
+          <nav class="chan-list" aria-label="频道列表">
+            <a href="#featured">短剧精选<span class="num">24</span></a>
+            <a href="#updates">今日更新<span class="num">48</span></a>
+            <a href="#categories">类型分类<span class="num">8</span></a>
+            <a href="#deepdive">深度解析<span class="num">4</span></a>
+            <a href="#guide">观看路径<span class="num">3</span></a>
+            <a href="#faq">常见问答<span class="num">6</span></a>
+            <a href="#comments">社区评论<span class="num">16</span></a>
+            <a href="#news">相关资讯<span class="num">6</span></a>
+            <a href="#rank">热度榜单<span class="num">10</span></a>
+            <a href="#guide">创作者专区<span class="num">12</span></a>
+          </nav>
+        </div>
+        <div class="panel">
+          <h3>直播排期</h3>
+          <ul class="schedule">
+            <li><span class="st">18:30</span><span class="sn">老陈说剧</span></li>
+            <li><span class="st">20:00</span><span class="sn">阿豆连麦</span></li>
+            <li><span class="st">21:30</span><span class="sn">编剧小满</span></li>
+            <li><span class="st">22:45</span><span class="sn">深夜剧场</span></li>
+          </ul>
+        </div>
+      </aside>
+
+      <!-- 主内容 -->
+      <div class="main">
+
+        <!-- 1. 领域概览 -->
+        <section class="section" id="overview">
+          <div class="sec-head">
+            <h2>豆花社区tv 内容领域概览</h2>
+          </div>
+          <div class="overview">
+            <p><strong>豆花社区tv</strong> 是一个以竖屏短剧与日常直播为核心的内容社区，内容大致分为四条主线：十分钟以内的竖屏连续剧、主播实况与连麦、创作者幕后与教学、以及社区弹幕与剧评讨论。短剧是主体，题材集中在都市情感、悬疑推理、生活流喜剧和古装轻喜四类，多数作品单集 3—8 分钟，按周更新。</p>
+            <p>当前值得关注的方向有三块：一是<strong>悬疑短剧</strong>的叙事密度提升，像《雾港来信》《第七码头的雨》开始用多线伏笔；二是<strong>生活流喜剧</strong>走红，豆花巷口系列靠方言与邻里细节积累了稳定观众；三是创作者频道扩容，竖屏运镜、分镜脚本、低成本布光等教程条目持续增加。</p>
+            <p>对于刚接触的观众，建议先从完结短剧入手，再跟着更新动态追新。直播板块与短剧互相导流，主播常在直播里拆解剧情走向，社区评论则承担了讨论与避雷的功能。</p>
+          </div>
+        </section>
+
+        <!-- 2. 精选内容推荐 -->
+        <section class="section" id="featured">
+          <div class="sec-head">
+            <h2>精选短剧与频道推荐</h2>
+            <a class="more" href="#rank">查看完整榜单 →</a>
+          </div>
+          <p class="sec-desc">按当下可看度排序，覆盖悬疑、生活流、都市情感与古装轻喜。</p>
+          <div class="card-grid">
+
+            <article class="card">
+              <div class="thumb">
+                <img src="https://picsum.photos/seed/douhua-wugang12/400/300" width="400" height="300" loading="lazy" alt="悬疑短剧雾港来信剧照">
+                <span class="badge">悬疑</span>
+                <span class="hot">更新至 12 集</span>
+              </div>
+              <div class="card-body">
+                <h4>雾港来信</h4>
+                <p>一封迟到十年的信牵出海港旧案，双线叙事在第 6 集后开始收网，节奏紧凑，适合连看。</p>
+                <div class="tags"><span class="tag accent">双线叙事</span><span class="tag">海港</span><span class="tag">旧案</span></div>
+                <div class="card-meta"><span>竖屏 · 单集 7 分钟</span><span class="score">9.2</span></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="thumb">
+                <img src="https://picsum.photos/seed/douhua-xiangkou08/400/300" width="400" height="300" loading="lazy" alt="生活流短剧豆花巷口剧照">
+                <span class="badge">生活流</span>
+                <span class="hot">更新至 12 集</span>
+              </div>
+              <div class="card-body">
+                <h4>豆花巷口</h4>
+                <p>方言喜剧，讲一条老街邻里间的琐碎日常，单集独立成篇，适合下饭时随手点开。</p>
+                <div class="tags"><span class="tag accent">方言喜剧</span><span class="tag">群像</span><span class="tag">下饭</span></div>
+                <div class="card-meta"><span>竖屏 · 单集 5 分钟</span><span class="score">8.8</span></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="thumb">
+                <img src="https://picsum.photos/seed/douhua-diqima15/400/300" width="400" height="300" loading="lazy" alt="悬疑短剧第七码头的雨剧照">
+                <span class="badge">悬疑</span>
+                <span class="hot">完结</span>
+              </div>
+              <div class="card-body">
+                <h4>第七码头的雨</h4>
+                <p>全程雨夜取景，靠对话推进推理，结局反转集中在最后三集，适合喜欢慢热的观众。</p>
+                <div class="tags"><span class="tag accent">推理</span><span class="tag">雨夜</span><span class="tag">反转</span></div>
+                <div class="card-meta"><span>竖屏 · 共 18 集</span><span class="score">8.9</span></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="thumb">
+                <img src="https://picsum.photos/seed/douhua-wanfeng03/400/300" width="400" height="300" loading="lazy" alt="都市情感短剧晚风便利店剧照">
+                <span class="badge">都市情感</span>
+                <span class="hot">更新至 7 集</span>
+              </div>
+              <div class="card-body">
+                <h4>晚风便利店</h4>
+                <p>夜班店员与常客的故事，每集围绕一位顾客展开，情感收束克制，适合睡前看两集。</p>
+                <div class="tags"><span class="tag accent">单元剧</span><span class="tag">夜班</span><span class="tag">治愈</span></div>
+                <div class="card-meta"><span>竖屏 · 单集 6 分钟</span><span class="score">8.6</span></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="thumb">
+                <img src="https://picsum.photos/seed/douhua-huajian11/400/300" width="400" height="300" loading="lazy" alt="古装轻喜短剧花间小吏剧照">
+                <span class="badge">古装轻喜</span>
+                <span class="hot">更新至 9 集</span>
+              </div>
+              <div class="card-body">
+                <h4>花间小吏</h4>
+                <p>小县城书吏的日常办案，台词密集笑点偏冷，服化道走朴素路线，靠人物关系取胜。</p>
+                <div class="tags"><span class="tag accent">轻喜</span><span class="tag">县衙</span><span class="tag">群像</span></div>
+                <div class="card-meta"><span>竖屏 · 单集 8 分钟</span><span class="score">8.4</span></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="thumb">
+                <img src="https://picsum.photos/seed/douhua-jingmo05/400/300" width="400" height="300" loading="lazy" alt="创作者频道静默分镜教学封面">
+                <span class="badge">创作者</span>
+                <span class="hot">教程 14 条</span>
+              </div>
+              <div class="card-body">
+                <h4>静默分镜</h4>
+                <p>创作者频道里的分镜教学栏目，用实拍对比讲解竖屏构图与镜头切换，适合新手参考。</p>
+                <div class="tags"><span class="tag accent">分镜</span><span class="tag">竖屏构图</span><span class="tag">教学</span></div>
+                <div class="card-meta"><span>更新 · 每周两条</span><span class="score">9.0</span></div>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <!-- 3. 最新更新 -->
+        <section class="section" id="updates">
+          <div class="sec-head">
+            <h2>今日更新与直播动态</h2>
+            <span class="more">12 月 3 日</span>
+          </div>
+          <div class="updates">
+            <div class="upd"><span class="time">08:40</span><div class="body"><b>豆花巷口 第 12 集</b><span>老周家的酱菜摊起争执，<em>方言梗密集</em>，本集为单元收尾。</span></div></div>
+            <div class="upd"><span class="time">10:15</span><div class="body"><b>雾港来信 第 12 集</b><span>第二封信解码，<em>旧案时间线</em>与首集埋点对上。</span></div></div>
+            <div class="upd"><span class="time">11:50</span><div class="body"><b>晚风便利店 第 7 集</b><span>新客登场，便利店夜班线首次出现<em>双主角</em>互动。</span></div></div>
+            <div class="upd"><span class="time">13:20</span><div class="body"><b>创作者频道「竖屏悬疑」分类</b><span>新增 27 条解析，含《第七码头的雨》结局拆解。</span></div></div>
+            <div class="upd"><span class="time">14:05</span><div class="body"><b>花间小吏 第 9 集</b><span>县衙新案上线，<em>冷幽默台词</em>占比提升。</span></div></div>
+            <div class="upd"><span class="time">15:30</span><div class="body"><b>《夜航船》预告</b><span>新悬疑短剧定档 12 月 8 日，主创直播预告同步放出。</span></div></div>
+            <div class="upd"><span class="time">17:00</span><div class="body"><b>老陈说剧 开播</b><span>本期聊<em>单元剧</em>与连续剧的取舍，连麦开放提问。</span></div></div>
+            <div class="upd"><span class="time">18:30</span><div class="body"><b>社区剧评区</b><span>《雾港来信》讨论帖破 800 楼，置顶整理时间线。</span></div></div>
+            <div class="upd"><span class="time">20:00</span><div class="body"><b>阿豆连麦直播</b><span>主题为<em>竖屏短剧的节奏控制</em>，邀请两位编剧连线。</span></div></div>
+            <div class="upd"><span class="time">21:30</span><div class="body"><b>编剧小满 直播</b><span>拆解《晚风便利店》的单元结构写法。</span></div></div>
+          </div>
+        </section>
+
+        <!-- 4. 分类入口 -->
+        <section class="section" id="categories">
+          <div class="sec-head">
+            <h2>类型分类入口</h2>
+          </div>
+          <div class="cats">
+            <a class="cat" href="#featured"><span class="ic">🕵️</span><b>悬疑推理</b><span>雾港来信等</span></a>
+            <a class="cat" href="#featured"><span class="ic">🏘️</span><b>生活流喜剧</b><span>豆花巷口等</span></a>
+            <a class="cat" href="#featured"><span class="ic">💌</span><b>都市情感</b><span>晚风便利店等</span></a>
+            <a class="cat" href="#featured"><span class="ic">🏮</span><b>古装轻喜</b><span>花间小吏等</span></a>
+            <a class="cat" href="#guide"><span class="ic">🎬</span><b>创作者教学</b><span>分镜与布光</span></a>
+            <a class="cat" href="#updates"><span class="ic">📺</span><b>直播排期</b><span>主播连麦</span></a>
+            <a class="cat" href="#comments"><span class="ic">💬</span><b>社区剧评</b><span>时间线整理</span></a>
+            <a class="cat" href="#rank"><span class="ic">🔥</span><b>热度榜单</b><span>周榜更新</span></a>
+          </div>
+        </section>
+
+        <!-- 5. 深度解析 -->
+        <section class="section" id="deepdive">
+          <div class="sec-head">
+            <h2>深度解析：短剧类型差异与判断维度</h2>
+          </div>
+          <div class="article">
+            <h3>连续剧与单元剧的取舍</h3>
+            <p>豆花社区tv 上的短剧大致分两类。<strong>连续剧</strong>以《雾港来信》《第七码头的雨》为代表，靠一条主线贯穿全集，单集结尾留钩子，适合一次性连看；<strong>单元剧</strong>如《晚风便利店》《豆花巷口》，每集独立成篇，人物关系缓慢积累，适合碎片时间。判断标准很简单：如果一集必须记住上一集的信息，就是连续剧；如果单集能独立看懂，就是单元剧。</p>
+            <h3>悬疑短剧的三个评判维度</h3>
+            <ul>
+              <li><strong>伏笔回收率</strong>：前期埋的线索是否在结局前有交代，《第七码头的雨》结局三集集中回收，完成度较高。</li>
+              <li><strong>信息密度</strong>：单集 5—8 分钟内能否推进至少一个有效信息点，拖沓会明显拉低观感。</li>
+              <li><strong>反转合理性</strong>：反转需要在前文有可回溯的铺垫，纯靠临场揭底的容易失分。</li>
+            </ul>
+            <h3>生活流喜剧的看点在细节</h3>
+            <p>生活流喜剧不依赖强情节，靠人物口音、场景陈设和对话节奏取胜。《豆花巷口》每集围绕一个老街琐事展开，方言与邻里关系是主要笑点来源，这类作品适合对情节强度要求不高、想放松的观众。相比之下，《花间小吏》把轻喜放进古装县衙场景，台词更密，笑点偏冷，需要一点耐心进入。</p>
+            <h3>创作者频道怎么用</h3>
+            <p>创作者频道的教学条目按难度分层：入门看竖屏构图与基础布光，进阶看分镜拆解与节奏剪辑。像《静默分镜》这类栏目用实拍对比讲解，比纯文字教程更容易上手。若只是想了解某部剧为什么好看，社区剧评区的拆解帖往往比教程更直接。</p>
+          </div>
+        </section>
+
+        <!-- 6. 观看路径 -->
+        <section class="section" id="guide">
+          <div class="sec-head">
+            <h2>观看路径与投入建议</h2>
+          </div>
+          <div class="paths">
+            <div class="path">
+              <h4>先看完结剧</h4>
+              <p>时间有限时优先选已完结作品，如《第七码头的雨》共 18 集，一晚可看完，不用等更新。</p>
+              <span class="tag accent">低等待成本</span>
+            </div>
+            <div class="path">
+              <h4>再按类型跟新</h4>
+              <p>确定偏好后跟新剧更划算。喜欢悬疑就盯《雾港来信》，喜欢轻松就追《豆花巷口》。</p>
+              <span class="tag accent">按口味订阅</span>
+            </div>
+            <div class="path">
+              <h4>用直播补背景</h4>
+              <p>主播连麦常拆解剧情与制作细节，看完剧再听直播，能补上不少没注意到的伏笔。</p>
+              <span class="tag accent">延伸理解</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- 7. FAQ -->
+        <section class="section" id="faq">
+          <div class="sec-head">
+            <h2>常见问答</h2>
+          </div>
+          <div class="faq">
+            <details>
+              <summary>豆花社区tv 的短剧一般多久更新一集？</summary>
+              <div class="ans">多数连载短剧按周更新，每周 2—3 集；部分作品采用日更，单集 3—8 分钟。完结后会在更新动态里标注完结状态。</div>
+            </details>
+            <details>
+              <summary>《雾港来信》和《第七码头的雨》有什么区别？</summary>
+              <div class="ans">前者是双线叙事、更新中，节奏偏快；后者已完结，靠对话推进推理，反转集中在最后三集，整体更慢热。喜欢连看可选后者，喜欢跟更选前者。</div>
+            </details>
+            <details>
+              <summary>第一次接触竖屏短剧，从哪部开始看比较好？</summary>
+              <div class="ans">建议从单元剧入手，《晚风便利店》每集独立、情感克制，容易进入状态；若偏好强情节，可先看已完结的《第七码头的雨》。</div>
+            </details>
+            <details>
+              <summary>悬疑类短剧的评判标准通常是什么？</summary>
+              <div class="ans">主要看伏笔回收率、单集信息密度和反转合理性三项。伏笔有交代、每集推进至少一个有效信息点、反转有前文铺垫的作品，通常口碑更稳。</div>
+            </details>
+            <details>
+              <summary>直播排期在哪里看，会变动吗？</summary>
+              <div class="ans">左侧直播排期与今日更新动态会同步当日安排，主播临时调整时会在动态里标注。常见时段为 18:30 到 22:45。</div>
+            </details>
+            <details>
+              <summary>创作者频道的教程适合零基础吗？</summary>
+              <div class="ans">适合。竖屏构图、基础布光等入门条目从零讲起，《静默分镜》用实拍对比演示，跟着看一遍基本能上手拍摄。</div>
+            </details>
+          </div>
+        </section>
+
+        <!-- 8. 用户评论 -->
+        <section class="section" id="comments">
+          <div class="sec-head">
+            <h2>社区评论</h2>
+            <span class="more">近 24 小时 16 条精选</span>
+          </div>
+          <div class="comments">
+            <div class="cmt"><div class="cmt-top"><span class="avatar">林</span><b>林间小满</b><span class="star">★★★★★</span></div><p>《雾港来信》第 12 集把第一封信的时间对上了，前面几集的细节确实没白埋。</p></div>
+            <div class="cmt"><div class="cmt-top"><span class="avatar">阿</span><b>阿豆家的猫</b><span class="star">★★★★☆</span></div><p>豆花巷口方言太亲切了，下饭神器。就是单集太短，一集不够看。</p></div>
+            <div class="cmt"><div class="cmt-top"><span class="avatar">海</span><b>海港夜班</b><span class="star">★★★★★</span></div><p>第七码头的雨结局反转我给满分，雨夜取景的氛围感是加分项。</p></div>
+            <div class="cmt"><div class="cmt-top"><span class="avatar">陈</span><b>陈小舟</b><span class="star">★★★☆☆</span></div><p>花间小吏台词太密了，前两集有点劝退，看到第四集才找到笑点。</p></div>
+            <div class="cmt"><div class="cmt-top"><span class="avatar">夜</span><b>夜风不凉</b><span class="star">★★★★☆</span></div><p>晚风便利店每集一个顾客的设定很稳，就是主线推进有点慢。</p></div>
+            <div class="cmt"><div class="cmt-top"><span class="avatar">分</span><b>分镜练习生</b><span class="star">★★★★★</span></div><p>静默分镜那期竖屏构图讲得很实在，实拍对比一看就懂。</p></div>
+            <div class="cmt"><div class="cmt-top"><span class="avatar">老</span><b>老陈的观众</b><span class="star">★★★★☆</span></div><p>今天老陈说剧聊单元剧和连续剧，讲得挺清楚，连麦提问也回答得认真。</p></div>
+            <div class="cmt"><div class="cmt-top"><span class="avatar">豆</span><b>豆花不加糖</b><span class="star">★★★★★</span></div><p>社区剧评区整理的时间线太有用了，看雾港来信没跟上全靠它。</p></div>
+            <div class="cmt"><div class="cmt-top"><span class="avatar">雾</span><b>雾里看剧</b><span class="star">★★★☆☆</span></div><p>悬疑短剧最近有点同质化，希望多来点像夜航船这样的新设定。</p></div>
+            <div class="cmt"><div class="cmt-top"><span class="avatar">轻</span><b>轻喜爱好者</b><span class="star">★★★★☆</span></div><p>花间小吏的县衙场景搭得朴素但耐看，群像关系是亮点。</p></div>
+            <div class="cmt"><div class="cmt-top"><span class="avatar">编</span><b>编剧门外汉</b><span class="star">★★★★★</span></div><p>小满直播拆单元结构那期收藏了，写短剧脚本正好用得上。</p></div>
+            <div class="cmt"><div class="cmt-top"><span class="avatar">半</span><b>半盏茶</b><span class="star">★★★★☆</span></div><p>喜欢这种单集不长、一晚上能追好几部的节奏，通勤路上也能看。</p></div>
+            <div class="cmt"><div class="cmt-top"><span class="avatar">雨</span><b>雨天便利店</b><span class="star">★★★★★</span></div><p>晚风便利店第七集双主角互动终于来了，等了好久。</p></div>
+            <div class="cmt"><div class="cmt-top"><span class="avatar">码</span><b>码头旧客</b><span class="star">★★★★☆</span></div><p>第七码头的雨要是能出个番外讲讲配角就好了，人物立得住。</p></div>
+            <div class="cmt"><div class="cmt-top"><span class="avatar">巷</span><b>巷口老王</b><span class="star">★★★☆☆</span></div><p>豆花巷口后面几集笑点有点重复，希望换个场景。</p></div>
+            <div class="cmt"><div class="cmt-top"><span class="avatar">灯</span><b>灯光小工</b><span class="star">★★★★★</span></div><p>创作者频道的低成本布光教程很实用，手机加一盏灯就能拍。</p></div>
+          </div>
+        </section>
+
+        <!-- 9. 相关资讯 -->
+        <section class="section" id="news">
+          <div class="sec-head">
+            <h2>相关资讯</h2>
+          </div>
+          <div class="news-list">
+            <article class="news">
+              <img class="nimg" src="https://picsum.photos/seed/douhua-yehang18/600/400" width="600" height="400" loading="lazy" alt="悬疑短剧夜航船定档海报">
+              <div class="nbody">
+                <span class="ndate">2026-12-03</span>
+                <h4>悬疑短剧《夜航船》定档 12 月 8 日</h4>
+                <p>新作以江上夜航为背景，主创将在开播当晚直播，首更三集。</p>
+              </div>
+            </article>
+            <article class="news">
+              <img class="nimg" src="https://picsum.photos/seed/douhua-guize21/600/400" width="600" height="400" loading="lazy" alt="社区剧评区规则调整公告配图">
+              <div class="nbody">
+                <span class="ndate">2026-12-02</span>
+                <h4>社区剧评区新增剧透折叠规则</h4>
+                <p>涉及关键反转的评论需勾选剧透标记，未标记内容将被折叠处理。</p>
+              </div>
+            </article>
+            <article class="news">
+              <img class="nimg" src="https://picsum.photos/seed/douhua-shuping24/600/400" width="600" height="400" loading="lazy" alt="竖屏悬疑分类扩容数据图">
+              <div class="nbody">
+                <span class="ndate">2026-12-01</span>
+                <h4>创作者频道「竖屏悬疑」分类扩容 27 条</h4>
+                <p>新增条目以结局拆解、伏笔梳理为主，多位编剧参与投稿。</p>
+              </div>
+            </article>
+            <article class="news">
+              <img class="nimg" src="https://picsum.photos/seed/douhua-danyuan27/600/400" width="600" height="400" loading="lazy" alt="单元剧与连续剧趋势对比配图">
+              <div class="nbody">
+                <span class="ndate">2026-11-29</span>
+                <h4>单元剧观看时长回升，生活流占比提高</h4>
+                <p>近两周单元剧完播率提升明显，《晚风便利店》进入热度榜前十。</p>
+              </div>
+            </article>
+            <article class="news">
+              <img class="nimg" src="https://picsum.photos/seed/douhua-lianmai30/600/400" width="600" height="400" loading="lazy" alt="主播连麦排期调整通知配图">
+              <div class="nbody">
+                <span class="ndate">2026-11-27</span>
+                <h4>阿豆连麦直播调整为每周三 20:00</h4>
+                <p>直播主题改为竖屏节奏控制，邀请编剧与剪辑师轮流连线。</p>
+              </div>
+            </article>
+            <article class="news">
+              <img class="nimg" src="https://picsum.photos/seed/douhua-fenjing33/600/400" width="600" height="400" loading="lazy" alt="静默分镜栏目更新封面">
+              <div class="nbody">
+                <span class="ndate">2026-11-25</span>
+                <h4>《静默分镜》更新竖屏转场专题</h4>
+                <p>用实拍对比演示三种常见转场方式，附分镜脚本模板下载说明。</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- 10. 相关推荐 -->
+        <section class="section" id="related">
+          <div class="sec-head">
+            <h2>相关推荐方向</h2>
+          </div>
+          <div class="tag-index">
+            <a href="#featured">双线叙事悬疑</a>
+            <a href="#featured">方言生活流</a>
+            <a href="#featured">单元剧治愈系</a>
+            <a href="#featured">古装县衙轻喜</a>
+            <a href="#guide">竖屏构图入门</a>
+            <a href="#guide">低成本布光</a>
+            <a href="#deepdive">伏笔回收分析</a>
+            <a href="#rank">周热度榜单</a>
+          </div>
+        </section>
+
+        <!-- 11. 热度榜单 -->
+        <section class="section" id="rank">
+          <div class="sec-head">
+            <h2>本周热度榜单</h2>
+            <span class="more">截至 12 月 3 日</span>
+          </div>
+          <ol class="rank">
+            <li><span class="no">1</span><span class="rname">雾港来信</span><span class="rtag">悬疑</span><span class="rval">98.6</span></li>
+            <li><span class="no">2</span><span class="rname">豆花巷口</span><span class="rtag">生活流</span><span class="rval">96.2</span></li>
+            <li><span class="no">3</span><span class="rname">第七码头的雨</span><span class="rtag">悬疑</span><span class="rval">94.8</span></li>
+            <li><span class="no">4</span><span class="rname">晚风便利店</span><span class="rtag">都市情感</span><span class="rval">92.1</span></li>
+            <li><span class="no">5</span><span class="rname">花间小吏</span><span class="rtag">古装轻喜</span><span class="rval">90.4</span></li>
+            <li><span class="no">6</span><span class="rname">静默分镜</span><span class="rtag">创作者</span><span class="rval">89.7</span></li>
+            <li><span class="no">7</span><span class="rname">夜航船（预告）</span><span class="rtag">悬疑</span><span class="rval">88.3</span></li>
+            <li><span class="no">8</span><span class="rname">老陈说剧</span><span class="rtag">直播</span><span class="rval">86.9</span></li>
+            <li><span class="no">9</span><span class="rname">编剧小满直播</span><span class="rtag">直播</span><span class="rval">85.5</span></li>
+            <li><span class="no">10</span><span class="rname">阿豆连麦</span><span class="rtag">直播</span><span class="rval">84.2</span></li>
+          </ol>
+        </section>
+
+      </div>
+
+      <!-- 右辅助栏 -->
+      <aside class="side-right">
+        <div class="panel">
+          <h3>热榜速览</h3>
+          <ul class="hot-list">
+            <li><span class="idx">1</span><span class="hl-name">雾港来信 第 12 集</span></li>
+            <li><span class="idx">2</span><span class="hl-name">豆花巷口 第 12 集</span></li>
+            <li><span class="idx">3</span><span class="hl-name">第七码头的雨 结局解析</span></li>
+            <li><span class="idx">4</span><span class="hl-name">晚风便利店 双主角互动</span></li>
+            <li><span class="idx">5</span><span class="hl-name">花间小吏 县衙新案</span></li>
+            <li><span class="idx">6</span><span class="hl-name">夜航船 定档预告</span></li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>今晚直播</h3>
+          <ul class="schedule">
+            <li><span class="st">20:00</span><span class="sn">阿豆连麦</span></li>
+            <li><span class="st">21:30</span><span class="sn">编剧小满</span></li>
+            <li><span class="st">22:45</span><span class="sn">深夜剧场</span></li>
+          </ul>
+        </div>
+        <div class="panel cta-box">
+          <h3>加入追更</h3>
+          <p>订阅更新动态，第一时间收到新集与直播提醒。</p>
+          <a class="btn btn-primary" href="#updates">订阅更新</a>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</main>
+
+<!-- 页脚 -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="#top">
+          <svg class="logo" viewBox="0 0 40 40" aria-hidden="true">
+            <rect x="2" y="6" width="36" height="28" rx="8" fill="#ffb24a"/>
+            <circle cx="14" cy="17" r="4" fill="#0e1220" opacity=".85"/>
+            <circle cx="26" cy="17" r="4" fill="#0e1220" opacity=".85"/>
+            <path d="M12 26c4 3 12 3 16 0" stroke="#0e1220" stroke-width="2.4" stroke-linecap="round" fill="none" opacity=".8"/>
+          </svg>
+          <span class="bn">豆花社区<em>tv</em></span>
+        </a>
+        <p>竖屏短剧与直播排期的内容社区，记录每天上新的剧集、主播节目单与创作者教程。</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容频道</h4>
+        <ul>
+          <li><a href="#featured">精选短剧</a></li>
+          <li><a href="#updates">今日更新</a></li>
+          <li><a href="#categories">类型分类</a></li>
+          <li><a href="#rank">热度榜单</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>观看帮助</h4>
+        <ul>
+          <li><a href="#guide">观看路径</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#deepdive">深度解析</a></li>
+          <li><a href="#related">相关推荐</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>社区</h4>
+        <ul>
+          <li><a href="#comments">社区评论</a></li>
+          <li><a href="#news">相关资讯</a></li>
+          <li><a href="#updates">直播排期</a></li>
+          <li><a href="#overview">频道概览</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>站内短剧名、评分与榜单数据为社区示例内容，用于展示内容组织方式；具体作品信息以实际播出为准。</p>
+      <p>© 2026 豆花社区tv · 内容由社区创作者共同维护</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('mainNav');
+  if(menuBtn && nav){
+    menuBtn.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    nav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        nav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  var input = document.getElementById('siteSearch');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#featured .card'));
+  var news = Array.prototype.slice.call(document.querySelectorAll('#news .news'));
+  var upd = Array.prototype.slice.call(document.querySelectorAll('#updates .upd'));
+  var allItems = cards.concat(news).concat(upd);
+
+  if(input){
+    var tip = document.createElement('div');
+    tip.style.cssText = 'font-size:13px;color:#7b85a1;padding:8px 2px;display:none;';
+    tip.setAttribute('role','status');
+    var anchor = document.getElementById('featured');
+    anchor.parentNode.insertBefore(tip, anchor);
+
+    input.addEventListener('input', function(){
+      var q = input.value.trim().toLowerCase();
+      var hit = 0;
+      allItems.forEach(function(el){
+        var text = el.textContent.toLowerCase();
+        var show = !q || text.indexOf(q) !== -1;
+        el.style.display = show ? '' : 'none';
+        if(show && q) hit++;
+      });
+      if(q){
+        tip.style.display = 'block';
+        tip.textContent = hit > 0
+          ? '找到 ' + hit + ' 条与「' + input.value.trim() + '」相关的内容，已在上方板块中显示。'
+          : '没有找到与「' + input.value.trim() + '」相关的条目，可试试「雾港」「豆花巷口」「直播」等关键词。';
+      }else{
+        tip.style.display = 'none';
+      }
+    });
+  }
+})();
+</script>
+</body>
+  </html>
