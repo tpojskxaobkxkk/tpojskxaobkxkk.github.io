@@ -1,0 +1,885 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蛙漫_蛙漫漫画在线阅读_蛙漫官方作品与更新</title>
+<meta name="description" content="蛙漫品牌官方网站：蛙漫漫画在线阅读平台，汇集原创连载、热门新番、条漫与画师访谈，提供蛙漫作品库、更新日历与社区资讯。">
+<meta name="keywords" content="蛙漫,蛙漫漫画,蛙漫在线阅读,蛙漫官方,蛙漫更新">
+<link rel="canonical" href="https://www.waman-demo.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="蛙漫_蛙漫漫画在线阅读_蛙漫官方作品与更新">
+<meta property="og:description" content="蛙漫漫画在线阅读平台，原创连载、热门新番、更新日历与画师访谈一页掌握。">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "蛙漫",
+  "alternateName": "蛙漫漫画",
+  "url": "https://www.waman-demo.example/",
+  "description": "蛙漫漫画在线阅读平台官方网站，提供原创连载、热门新番、更新日历与画师访谈。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.waman-demo.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "蛙漫",
+    "url": "https://www.waman-demo.example/",
+    "slogan": "一页一世界，蛙漫陪你追更",
+    "foundingDate": "2016-05-18",
+    "areaServed": "中国大陆",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "读者与版权合作",
+      "email": "hello@waman-demo.example",
+      "availableLanguage": "zh-CN"
+    }
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2fa37a;
+  --brand-deep:#1c6d52;
+  --brand-light:#e6f5ef;
+  --accent:#f0a13a;
+  --ink:#1d2b27;
+  --ink-soft:#4c5f59;
+  --line:#d9e6e0;
+  --bg:#f5faf8;
+  --white:#ffffff;
+  --shadow:0 10px 30px rgba(28,109,82,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  font-size:1rem;
+  line-height:1.75;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;outline-offset:3px;}
+:focus-visible{outline:2px solid var(--brand);border-radius:6px;}
+.skip-link{
+  position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.7rem 1.1rem;z-index:200;
+}
+.skip-link:focus{left:1rem;top:1rem;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(245,250,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 0;flex-wrap:wrap;
+}
+.logo{
+  font-size:1.5rem;font-weight:800;letter-spacing:.06em;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.45rem;
+}
+.logo:hover{text-decoration:none;color:var(--brand);}
+.logo .dot{
+  width:.62rem;height:.62rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block;
+}
+.nav-toggle{
+  margin-left:auto;background:var(--white);border:1px solid var(--line);
+  color:var(--ink);border-radius:10px;padding:.45rem .8rem;font-size:.95rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.4rem;
+}
+.nav-toggle:hover{border-color:var(--brand);color:var(--brand-deep);}
+.site-nav{
+  width:100%;display:none;
+}
+.site-nav.open{display:block;}
+.site-nav ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.2rem;}
+.site-nav a{
+  display:block;padding:.55rem .6rem;border-radius:10px;
+  color:var(--ink-soft);font-size:.95rem;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--brand-light);color:var(--brand-deep);text-decoration:none;}
+.search-box{
+  display:flex;gap:.4rem;flex:1 1 100%;order:5;
+}
+.search-box input{
+  flex:1;min-width:0;padding:.55rem .8rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.95rem;background:var(--white);color:var(--ink);
+}
+.search-box input::placeholder{color:#8aa39b;}
+.search-box button{
+  padding:.55rem 1rem;border:none;border-radius:10px;background:var(--brand);color:#fff;
+  font-size:.95rem;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand-deep);}
+.search-tip{width:100%;font-size:.85rem;color:var(--ink-soft);padding:.2rem .2rem 0;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#e6f5ef 0%,#f5faf8 55%,#eef7f3 100%);
+  border-bottom:1px solid var(--line);
+  padding:3rem 0 3.4rem;
+}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:2rem;align-items:center;}
+.hero h1{
+  font-size:clamp(1.7rem,5.2vw,2.7rem);line-height:1.32;margin:.4rem 0 1rem;
+  letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:var(--brand-deep);}
+.hero p.lead{color:var(--ink-soft);font-size:1.02rem;margin:0 0 1.4rem;max-width:44rem;}
+.badge-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem;}
+.badge{
+  background:var(--white);border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .8rem;font-size:.82rem;color:var(--brand-deep);
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-block;padding:.68rem 1.3rem;border-radius:12px;font-size:.96rem;
+  cursor:pointer;border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .2s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,163,122,.28);}
+.btn-primary:hover{background:var(--brand-deep);text-decoration:none;color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:var(--white);color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);text-decoration:none;transform:translateY(-2px);}
+.hero-art{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  background:#fff;border:1px solid var(--line);
+}
+.hero-art img{width:100%;aspect-ratio:16/10;object-fit:cover;}
+.hero-figure figcaption{
+  font-size:.82rem;color:var(--ink-soft);padding:.6rem .8rem;border-top:1px solid var(--line);
+}
+
+/* section common */
+section{padding:3.2rem 0;}
+.section-head{max-width:52rem;margin-bottom:1.8rem;}
+.section-head .eyebrow{
+  font-size:.8rem;letter-spacing:.18em;color:var(--brand);text-transform:uppercase;font-weight:700;
+}
+.section-head h2{font-size:clamp(1.35rem,3.4vw,2rem);margin:.35rem 0 .6rem;line-height:1.35;}
+.section-head p{color:var(--ink-soft);margin:0;}
+.alt-bg{background:linear-gradient(180deg,#ffffff 0%,#f2faf6 100%);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* stats */
+.stats{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;
+}
+.stat{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;text-align:center;transition:transform .2s ease,box-shadow .2s ease;
+}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.stat strong{display:block;font-size:clamp(1.3rem,4vw,1.9rem);color:var(--brand-deep);line-height:1.2;}
+.stat span{font-size:.86rem;color:var(--ink-soft);}
+
+/* filter + cards */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  border-radius:999px;padding:.42rem 1rem;font-size:.9rem;cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;}
+.card-grid{display:grid;grid-template-columns:1fr;gap:1.4rem;}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bfe0d2;}
+.card-figure{margin:0;position:relative;background:#eef7f3;}
+.card-figure img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .5s ease;}
+.card:hover .card-figure img{transform:scale(1.045);}
+.tag{
+  position:absolute;left:.75rem;top:.75rem;background:rgba(28,109,82,.88);color:#fff;
+  font-size:.75rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{font-size:1.08rem;margin:0;line-height:1.45;}
+.card-body p{font-size:.93rem;color:var(--ink-soft);margin:0;}
+.card-meta{display:flex;flex-wrap:wrap;gap:.6rem;font-size:.8rem;color:#6c857e;}
+.card-actions{
+  display:flex;align-items:center;gap:.55rem;margin-top:auto;padding-top:.7rem;
+  border-top:1px dashed var(--line);
+}
+.act{
+  background:var(--white);border:1px solid var(--line);border-radius:10px;
+  padding:.36rem .72rem;font-size:.85rem;color:var(--ink-soft);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.32rem;transition:all .18s ease;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);}
+.act.liked{background:#fdeee0;border-color:#f0c294;color:#a8621a;font-weight:600;}
+.act.saved{background:var(--brand-light);border-color:#a9d6c3;color:var(--brand-deep);font-weight:600;}
+.act.copy{accent-color:var(--brand);}
+.count{font-variant-numeric:tabular-nums;}
+.empty-note{
+  display:none;padding:1.4rem;text-align:center;color:var(--ink-soft);
+  background:var(--white);border:1px dashed var(--line);border-radius:var(--radius);
+}
+.empty-note.show{display:block;}
+
+/* timeline / calendar */
+.calendar{display:grid;grid-template-columns:1fr;gap:1rem;}
+.day{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;
+}
+.day h3{font-size:1rem;margin:0 0 .7rem;color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;}
+.day h3::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:var(--accent);}
+.day ul{list-style:none;margin:0;padding:0;display:grid;gap:.55rem;}
+.day li{
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem;
+  font-size:.92rem;color:var(--ink-soft);padding:.5rem .6rem;border-radius:10px;
+  transition:background .18s ease;
+}
+.day li:hover{background:var(--brand-light);}
+.day li b{color:var(--ink);font-weight:600;}
+.day li span.time{font-size:.8rem;color:#6c857e;font-variant-numeric:tabular-nums;}
+
+/* two column text */
+.split{display:grid;grid-template-columns:1fr;gap:1.6rem;}
+.prose{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.35rem;}
+.prose h3{margin-top:0;font-size:1.08rem;}
+.prose p{font-size:.96rem;color:var(--ink-soft);}
+.prose ul{margin:0;padding-left:1.1rem;color:var(--ink-soft);font-size:.95rem;display:grid;gap:.35rem;}
+.panel-img{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);}
+.panel-img img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem;}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand-deep);background:#f3faf7;}
+.faq-q .plus{color:var(--brand);transition:transform .25s ease;flex:none;font-weight:700;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{padding:0 1.1rem 1.05rem;color:var(--ink-soft);font-size:.95rem;display:none;}
+.faq-item.open .faq-a{display:block;}
+
+/* subscribe */
+.subscribe{
+  background:linear-gradient(135deg,#1c6d52 0%,#2fa37a 65%,#57bb92 100%);
+  color:#fff;border-radius:22px;padding:2.2rem 1.4rem;text-align:center;
+}
+.subscribe h2{color:#fff;font-size:clamp(1.3rem,3.4vw,1.9rem);margin:.2rem 0 .7rem;}
+.subscribe p{color:#dff3ea;margin:0 auto 1.4rem;max-width:36rem;font-size:.96rem;}
+.sub-form{display:flex;flex-direction:column;gap:.6rem;max-width:32rem;margin:0 auto;}
+.sub-form input{
+  padding:.72rem .95rem;border-radius:12px;border:1px solid rgba(255,255,255,.5);
+  background:rgba(255,255,255,.94);color:var(--ink);font-size:.95rem;font-family:inherit;
+}
+.sub-form button{
+  padding:.72rem 1.1rem;border-radius:12px;border:none;background:#f0a13a;color:#3b2405;
+  font-weight:700;font-size:.95rem;cursor:pointer;transition:transform .18s ease,background .18s ease;
+  font-family:inherit;
+}
+.sub-form button:hover{background:#fdb54e;transform:translateY(-2px);}
+.form-msg{font-size:.86rem;color:#fff3e0;min-height:1.2em;}
+
+/* footer */
+.site-footer{
+  background:#14402f;color:#c8e1d7;padding:2.6rem 0 1.6rem;font-size:.92rem;
+}
+.footer-grid{display:grid;grid-template-columns:1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+.site-footer a{color:#b9dccd;}
+.site-footer a:hover{color:#f0a13a;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.42rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#9cc0b1;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.4rem);
+  background:#1d2b27;color:#fff;padding:.62rem 1.05rem;border-radius:12px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .22s ease,transform .22s ease;z-index:300;
+  box-shadow:0 12px 30px rgba(0,0,0,.24);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.back-top{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:250;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);
+  background:var(--white);color:var(--brand-deep);font-size:1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .22s ease,transform .22s ease;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{background:var(--brand);color:#fff;transform:translateY(-3px);}
+
+/* responsive */
+@media (min-width:640px){
+  .stats{grid-template-columns:repeat(4,1fr);}
+  .card-grid{grid-template-columns:repeat(2,1fr);}
+  .calendar{grid-template-columns:repeat(2,1fr);}
+  .sub-form{flex-direction:row;}
+  .sub-form input{flex:1;}
+}
+@media (min-width:768px){
+  .nav-toggle{display:none;}
+  .site-nav{display:block;width:auto;margin-left:1.2rem;}
+  .site-nav ul{flex-direction:row;gap:.25rem;}
+  .site-nav a{padding:.45rem .8rem;}
+  .search-box{order:0;flex:0 0 15rem;margin-left:auto;}
+  .search-tip{position:absolute;left:0;top:100%;}
+  .hero{padding:4.2rem 0 4.6rem;}
+  .hero-grid{grid-template-columns:1.05fr .95fr;}
+  .split{grid-template-columns:1.1fr .9fr;align-items:start;}
+  section{padding:4rem 0;}
+}
+@media (min-width:1024px){
+  .card-grid{grid-template-columns:repeat(3,1fr);}
+  .calendar{grid-template-columns:repeat(3,1fr);}
+  .footer-grid{grid-template-columns:1.4fr 1fr 1fr 1fr;}
+  .wrap{width:min(1180px,90vw);}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="蛙漫首页"><span class="dot" aria-hidden="true"></span>蛙漫</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#works">作品库</a></li>
+        <li><a href="#calendar">更新日历</a></li>
+        <li><a href="#craft">创作频道</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">投稿与联系</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <label class="skip-link" for="siteSearch">搜索蛙漫作品</label>
+      <input id="siteSearch" type="search" placeholder="搜索蛙漫作品、标签或作者" autocomplete="off">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+  </div>
+  <div class="wrap"><div class="search-tip" id="searchTip" role="status" aria-live="polite"></div></div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="badge-row">
+          <span class="badge">原创连载 · 每日更新</span>
+          <span class="badge">条漫与黑白页均可阅读</span>
+          <span class="badge">实名版权保护</span>
+        </div>
+        <h1>蛙漫：把每一页故事讲清楚，<em>让追更变成习惯</em></h1>
+        <p class="lead">蛙漫是一个以故事质量为核心的漫画在线阅读平台。从都市日常到科幻冒险，从校园群像到悬疑短篇，蛙漫坚持每周固定档期更新，让读者打开页面就能看到稳定、清晰、排版舒服的漫画内容。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#works">浏览蛙漫作品库</a>
+          <a class="btn btn-ghost" href="#calendar">查看本周更新</a>
+        </div>
+      </div>
+      <figure class="hero-art hero-figure">
+        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=1000&q=70" alt="蛙漫读者在安静房间里浏览漫画页面，桌上摆着笔记本与热茶" width="1000" height="625" loading="eager">
+        <figcaption>蛙漫编辑部画面：读者在夜间完成一次连续追更。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section aria-label="平台数据">
+    <div class="wrap stats">
+      <div class="stat"><strong>1,860+</strong><span>已完成章节</span></div>
+      <div class="stat"><strong>74</strong><span>在更新作品</span></div>
+      <div class="stat"><strong>236</strong><span>签约画师作者</span></div>
+      <div class="stat"><strong>每日</strong><span>固定档期更新</span></div>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Works Library</div>
+        <h2>蛙漫作品库：按题材筛选你今天想读的那一部</h2>
+        <p>蛙漫作品库把连载、完结与短篇分开展示，读者可以先按题材标签筛选，再进入作品页查看简介、章节与更新频率。下方卡片中的点赞与收藏都可以直接在页面上操作，状态会立即反馈，方便你在筛选过程中做标记。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按题材筛选蛙漫作品">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="daily" type="button">都市日常</button>
+        <button class="chip" data-filter="scifi" type="button">科幻冒险</button>
+        <button class="chip" data-filter="campus" type="button">校园群像</button>
+        <button class="chip" data-filter="mystery" type="button">悬疑短篇</button>
+        <button class="chip" data-filter="nature" type="button">自然治愈</button>
+      </div>
+
+      <div class="card-grid" id="workGrid">
+        <article class="card" data-cat="daily">
+          <figure class="card-figure">
+            <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=800&q=70" alt="蛙漫都市日常作品《晚风便利店》封面氛围图，暮色街角的便利店灯光" width="800" height="450" loading="lazy">
+            <span class="tag">都市日常</span>
+          </figure>
+          <div class="card-body">
+            <h3>晚风便利店</h3>
+            <p>夜班店员与常客之间的小型对话合集。蛙漫用短篇结构记录街角夜晚的温度，每话八到十二页，适合通勤时读完。</p>
+            <div class="card-meta"><span>更新：每周二、周五</span><span>已连载 96 话</span><span>作者 小满</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="412">♡ <span class="count">412</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act copy" type="button" data-link="https://www.waman-demo.example/works/wanfeng">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="scifi">
+          <figure class="card-figure">
+            <img src="https://images.unsplash.com/photo-1454789548928-9efd52dc4031?auto=format&fit=crop&w=800&q=70" alt="蛙漫科幻冒险作品《轨道以北》封面氛围图，夜空中的人造卫星轨迹" width="800" height="450" loading="lazy">
+            <span class="tag">科幻冒险</span>
+          </figure>
+          <div class="card-body">
+            <h3>轨道以北</h3>
+            <p>近未来轨道城市的一次停电事故，牵出三组互不相识的人。蛙漫在分镜上采用大量长横页，强调空间层次。</p>
+            <div class="card-meta"><span>更新：每周三</span><span>已连载 52 话</span><span>作者 青苔</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="328">♡ <span class="count">328</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act copy" type="button" data-link="https://www.waman-demo.example/works/guidao">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="campus">
+          <figure class="card-figure">
+            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=800&q=70" alt="蛙漫校园群像作品《放学后第二排》封面氛围图，午后教室与窗边座位" width="800" height="450" loading="lazy">
+            <span class="tag">校园群像</span>
+          </figure>
+          <div class="card-body">
+            <h3>放学后第二排</h3>
+            <p>五个不同社团的高中生共用一间旧教室，各自带着想完成的计划。蛙漫保留了作者手写批注，读起来像翻看同学录。</p>
+            <div class="card-meta"><span>更新：每周四</span><span>已连载 74 话</span><span>作者 阿宿</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="506">♡ <span class="count">506</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act copy" type="button" data-link="https://www.waman-demo.example/works/dierpai">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="mystery">
+          <figure class="card-figure">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="蛙漫悬疑短篇作品《雾中拾遗》封面氛围图，浓雾笼罩的旧楼走廊" width="800" height="450" loading="lazy">
+            <span class="tag">悬疑短篇</span>
+          </figure>
+          <div class="card-body">
+            <h3>雾中拾遗</h3>
+            <p>每话独立成篇，主角在雾天替人寻找遗失物。蛙漫把线索藏进画面角落，鼓励读者回看细节，是编辑部推荐度最高的短篇系列之一。</p>
+            <div class="card-meta"><span>更新：每两周</span><span>已完结 21 话</span><span>作者 迟川</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="277">♡ <span class="count">277</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act copy" type="button" data-link="https://www.waman-demo.example/works/wuzhong">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="nature">
+          <figure class="card-figure">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="蛙漫自然治愈作品《溪边笔记》封面氛围图，林间溪流与斑驳树影" width="800" height="450" loading="lazy">
+            <span class="tag">自然治愈</span>
+          </figure>
+          <div class="card-body">
+            <h3>溪边笔记</h3>
+            <p>以季节为章，记录一条小溪从春天到冬天的变化。蛙漫建议搭配阅读器的竖屏模式，能更好感受条漫的呼吸节奏。</p>
+            <div class="card-meta"><span>更新：每周日</span><span>已连载 38 话</span><span>作者 木屿</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="198">♡ <span class="count">198</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act copy" type="button" data-link="https://www.waman-demo.example/works/xibian">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="daily">
+          <figure class="card-figure">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="蛙漫都市日常作品《一碗热汤》封面氛围图，餐桌上冒着热气的汤碗" width="800" height="450" loading="lazy">
+            <span class="tag">都市日常</span>
+          </figure>
+          <div class="card-body">
+            <h3>一碗热汤</h3>
+            <p>把日常饭菜画成故事，从街边小店到家常厨房。蛙漫编辑团队在每话末尾附一份当季食材小记，读起来轻松。</p>
+            <div class="card-meta"><span>更新：每周一</span><span>已连载 63 话</span><span>作者 南枝</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="361">♡ <span class="count">361</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act copy" type="button" data-link="https://www.waman-demo.example/works/retang">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty-note" id="emptyNote">当前筛选条件下暂无作品，试试切换其他题材标签。</div>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="calendar">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Update Calendar</div>
+        <h2>蛙漫更新日历：本周固定档期一眼看完</h2>
+        <p>蛙漫把更新日集中公布在日历板块，读者不必反复刷新列表。日历同时标注了特殊说明，例如休刊、合并更新与番外放送，方便安排阅读时间。以下档期为示例安排，实际以作品页提示为准。</p>
+      </div>
+      <div class="calendar">
+        <div class="day">
+          <h3>周一 / 周二</h3>
+          <ul>
+            <li><b>一碗热汤</b> 第 64 话 <span class="time">08:00</span></li>
+            <li><b>晚风便利店</b> 第 97 话 <span class="time">12:30</span></li>
+            <li><b>山中信箱</b> 番外篇 <span class="time">20:00</span></li>
+          </ul>
+        </div>
+        <div class="day">
+          <h3>周三 / 周四</h3>
+          <ul>
+            <li><b>轨道以北</b> 第 53 话 <span class="time">08:00</span></li>
+            <li><b>放学后第二排</b> 第 75 话 <span class="time">18:00</span></li>
+            <li><b>河堤联盟</b> 第 34 话 <span class="time">21:00</span></li>
+          </ul>
+        </div>
+        <div class="day">
+          <h3>周五 / 周末</h3>
+          <ul>
+            <li><b>晚风便利店</b> 第 98 话 <span class="time">12:30</span></li>
+            <li><b>溪边笔记</b> 第 39 话 <span class="time">19:00</span></li>
+            <li><b>雾中拾遗</b> 特别篇 <span class="time">21:30</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="craft">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Creator Channel</div>
+        <h2>蛙漫创作频道：分镜、节奏与一次完整的改稿记录</h2>
+        <p>蛙漫与签约画师的合作不止停在发布环节。创作频道会把一话作品从草稿到成稿的过程整理出来，讲清楚为什么删掉一格、为什么把对白挪到下一页。对读者来说，这是理解作品的另一条路径；对创作者来说，这里是可参考的实操笔记。</p>
+      </div>
+      <div class="split">
+        <div class="prose">
+          <h3>一话八页是怎样被安排出来的</h3>
+          <p>蛙漫编辑部内部把一话拆成四个动作：开场建立场景、中段给出变化、后段抛出问题、结尾留下下一话的入口。看似简单，但每一话的页数固定时，画师需要在非常有限的格子里完成信息分配。有一部都市日常作品曾经因为开场铺陈过长，导致结尾变得仓促，改稿时把前两格压成一整幅横向场景，节奏立刻通畅。</p>
+          <p>蛙漫在改稿环节会给作者一份标注过的页面，上面用不同颜色区分「必须保留」「可压缩」「建议删除」。这份标注并不是命令，而是一种讨论方式，画师在第二轮可以说明保留某个格子的理由，最终版本通常在两到三轮之后确定。</p>
+          <p>除了叙事，蛙漫也关注阅读舒适度：对白框不压在重要人物脸上，竖屏阅读时单格高度不超过一屏，黑色填充避免大面积纯黑以减轻手机屏幕的反光。这些细节单个都不起眼，叠加起来就决定了读者会不会愿意读完一整话。</p>
+          <ul>
+            <li>草稿阶段：确认每话的功能、情绪曲线与结尾钩子。</li>
+            <li>初稿阶段：完成分镜、对白与基础线稿，交由编辑标注。</li>
+            <li>成稿阶段：统一网点、上色与字体，输出多端适配版本。</li>
+            <li>上线阶段：目录、标签、关联推荐与更新日历同步。</li>
+          </ul>
+        </div>
+        <figure class="panel-img">
+          <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=900&q=70" alt="蛙漫画师在灯下对照分镜草稿修改页面，桌面摊开成排的画稿" width="900" height="675" loading="lazy">
+          <figcaption style="padding:.7rem .9rem;font-size:.85rem;color:#4c5f59;border-top:1px solid var(--line);background:#fff;">创作频道记录的一次改稿现场：分镜稿与成稿并排比对。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Reading Guide</div>
+        <h2>蛙漫阅读指南：怎样把追更安排得更舒服</h2>
+        <p>不同读者的节奏差别很大：有人喜欢攒够十话再一次读完，有人习惯在更新日当天点开。蛙漫在作品页提供了更新提醒与阅读进度记录，两种习惯都能被照顾到。下面这份指南整理了常见的阅读设置与使用建议。</p>
+      </div>
+      <div class="split">
+        <div class="prose">
+          <h3>关于阅读模式与设备</h3>
+          <p>蛙漫同时支持横向翻页与竖向滚动。横向翻页更适合黑白页漫，翻页时视线移动路径稳定；竖向滚动更贴合条漫的编排，连续滚动不容易打断情绪。页面会根据作品类型给出默认推荐，但在阅读器里随时可以切换，切换后进度会保留。</p>
+          <p>在屏幕亮度较低的环境里，建议开启阅读器的护眼底色，把纯白背景替换成低对比的浅灰绿色，长时间阅读时眼睛更放松。字号与对白框位置由作品本身决定，但阅读器允许调节缩放比例，放大后单格会自动换行，不会出现横向滚动条。</p>
+        </div>
+        <div class="prose">
+          <h3>关于进度与提醒</h3>
+          <p>登录后蛙漫会自动记录每一部作品的阅读位置，并在更新日推送一次提醒。提醒频率可以在设置里调整，从「每次更新」到「每周一次」都有。若某部作品进入休刊，页面会给出说明，避免读者反复刷新。</p>
+          <p>对已完结作品，蛙漫提供「专题阅读」入口，把主线、番外与作者后记串成一条顺序，适合一次读完的读者。收藏夹里也支持按题材分组，方便把不同心情的作品分开存放。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">FAQ</div>
+        <h2>蛙漫常见问题</h2>
+        <p>以下问题来自读者邮件与社区留言，按出现频率排序。点击问题即可展开查看说明。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">蛙漫的更新时间是固定的吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">大部分在更新作品都有固定档期，集中在周一至周日不同时段。遇作者休刊或临时调整，作品页与更新日历会同步标注，读者不会白跑一趟。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">在蛙漫收藏作品会有什么变化？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">收藏后作品会进入个人收藏夹，更新时页面会提示新章节。收藏状态可以在作品卡片上直接切换，按钮变成实心并改变配色，方便确认。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">蛙漫接受新画师投稿吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">接受。蛙漫常年开放投稿入口，提交方式包括完整短篇或三话以上的连载样稿。编辑部会在一到两周内给出一份反馈，指出题材定位、叙事节奏与画面完成度方面的建议。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">阅读时页面加载慢怎么办？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">可以先切换到流畅模式，降低单页图片体积。蛙漫的章节页面按格分批加载，网络较差时会优先显示已完成加载的画面，其余部分在滚动时补齐。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何找到同题材的其他作品？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">作品页底部会列出题材相近的推荐，也可以回到作品库使用标签筛选。每个标签都对应一组作品，切换标签后列表会立即更新。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="subscribe">
+        <h2>订阅蛙漫更新周报</h2>
+        <p>每周一封邮件，包含本周更新汇总、编辑推荐与画师专访。填写邮箱即可提交，格式有误时页面会即时提示；订阅成功后也会显示确认信息。</p>
+        <form class="sub-form" id="subForm" novalidate>
+          <label class="skip-link" for="subEmail">邮箱地址</label>
+          <input id="subEmail" name="email" type="email" placeholder="your@email.com" autocomplete="email">
+          <button type="submit">订阅周报</button>
+        </form>
+        <div class="form-msg" id="formMsg" role="status" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>蛙漫</h3>
+        <p>蛙漫是一个以故事质量为核心的漫画在线阅读平台，坚持固定档期更新与清晰的页面排版，让每一次追更都值得期待。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#works">蛙漫作品库</a></li>
+          <li><a href="#calendar">本周更新日历</a></li>
+          <li><a href="#craft">创作频道</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>合作与投稿</h3>
+        <ul>
+          <li><a href="#contact">画师投稿入口</a></li>
+          <li><a href="#contact">版权与授权咨询</a></li>
+          <li><a href="#contact">媒体采访联系</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注蛙漫</h3>
+        <ul>
+          <li>社区更新公告</li>
+          <li>编辑推荐书单</li>
+          <li>新作上线预告</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 蛙漫 · 保留所有权利</span>
+      <span>内容以作品页实际信息为准，更新档期可能临时调整</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth < 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#workGrid .card');
+  var emptyNote = document.getElementById('emptyNote');
+  function applyFilter(cat){
+    var visible = 0;
+    cards.forEach(function(card){
+      var match = (cat === 'all') || (card.dataset.cat === cat);
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    emptyNote.classList.toggle('show', visible === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      applyFilter(chip.dataset.filter);
+      showToast('已切换到「' + chip.textContent + '」题材');
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('.count');
+      var base = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? (base + 1) : base;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.childNodes[0].nodeValue = liked ? '♥ ' : '♡ ';
+      showToast(liked ? '已点赞这部蛙漫作品' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹，更新时会提醒你' : '已从收藏夹移除');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.act.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = btn.dataset.link || location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('作品链接已复制');
+        }, function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchTip = document.getElementById('searchTip');
+  function runSearch(){
+    var kw = searchInput.value.trim().toLowerCase();
+    if(!kw){
+      searchTip.textContent = '请输入作品名、题材或作者姓名。';
+      return;
+    }
+    var found = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var match = text.indexOf(kw) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) found++;
+    });
+    chips.forEach(function(c){ c.classList.remove('active'); });
+    var allChip = document.querySelector('.chip[data-filter="all"]');
+    if(allChip) allChip.classList.add('active');
+    emptyNote.classList.toggle('show', found === 0);
+    searchTip.textContent = found > 0
+      ? '在蛙漫作品库中找到 ' + found + ' 部与「' + searchInput.value.trim() + '」相关的作品。'
+      : '没有找到与「' + searchInput.value.trim() + '」匹配的作品，可尝试其他关键词。';
+    showToast(found > 0 ? '搜索完成，共 ' + found + ' 部作品' : '暂无匹配结果');
+  }
+  searchBtn.addEventListener('click', runSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ searchTip.textContent = ''; }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val);
+    if(!ok){
+      formMsg.textContent = '邮箱格式似乎不正确，请检查后再提交。';
+      subEmail.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功：更新周报将发送至 ' + val + '。';
+    subEmail.value = '';
+    showToast('已订阅蛙漫更新周报');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  function onScroll(){
+    if(window.scrollY > 480){
+      backTop.classList.add('show');
+    } else {
+      backTop.classList.remove('show');
+    }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
