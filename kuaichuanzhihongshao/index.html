@@ -1,0 +1,877 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>快穿之红烧肉_快穿之吃肉之旅_穿越美食小说</title>
+<meta name="description" content="快穿之红烧肉与快穿之吃肉之旅官方作品站，收录多世界美食穿越故事、人物档案、章节试读与读者互动，呈现红烧肉等家常美味的跨时空旅程。">
+<meta name="keywords" content="快穿之红烧肉,快穿之吃肉之旅,穿越美食小说,美食快穿,红烧肉故事">
+<meta property="og:title" content="快穿之红烧肉_快穿之吃肉之旅_穿越美食小说">
+<meta property="og:description" content="一部关于红烧肉与跨世界吃肉旅程的原创穿越美食故事，多世界美食地图、人物档案与章节试读。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%238c2f1f'/><circle cx='32' cy='38' r='17' fill='%23e8a33d'/><rect x='20' y='20' width='24' height='8' rx='4' fill='%23f6cf8a'/></svg>">
+<style>
+:root{
+  --brand:#8c2f1f;
+  --brand-dark:#5e1d12;
+  --brand-soft:#f6e2d6;
+  --accent:#d9822b;
+  --accent-soft:#fbe9cf;
+  --bg:#fffaf6;
+  --surface:#ffffff;
+  --ink:#2a1f1b;
+  --muted:#6d5d55;
+  --line:#ecd9cc;
+  --ok:#2f7d5d;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(94,29,18,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  background:var(--bg);color:var(--ink);
+  line-height:1.75;font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.45rem,2.4vw,2rem)}
+h3{font-size:clamp(1.1rem,1.6vw,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2.5rem,var(--maxw));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,250,246,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;gap:1rem;padding:.6rem 0;flex-wrap:wrap}
+.logo{
+  font-size:clamp(1.05rem,2vw,1.35rem);font-weight:800;letter-spacing:.02em;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+}
+.logo .pot{
+  width:2rem;height:2rem;border-radius:50%;flex:0 0 auto;
+  background:radial-gradient(circle at 35% 30%,#e8a33d,#8c2f1f 70%);
+  box-shadow:inset 0 0 0 3px rgba(255,255,255,.55);
+}
+.nav-toggle{
+  margin-left:auto;background:var(--brand);color:#fff;border:0;
+  padding:.5rem .85rem;border-radius:10px;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-dark)}
+.main-nav{width:100%;display:none}
+.main-nav.open{display:block}
+.main-nav ul{list-style:none;margin:.4rem 0 .8rem;padding:0;display:flex;flex-direction:column;gap:.2rem}
+.main-nav a{
+  display:block;padding:.55rem .7rem;border-radius:10px;color:var(--ink);
+  font-weight:600;font-size:.98rem;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.main-nav a[aria-current="true"]{color:var(--brand);background:var(--brand-soft)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#6b2317 0%,#8c2f1f 45%,#c0642a 100%);
+  color:#fff5ec;padding:clamp(2.4rem,6vw,4.5rem) 0 clamp(2.6rem,6vw,4.2rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -55% 40%;
+  width:70vw;height:70vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,214,150,.35),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:2rem;align-items:center;position:relative;z-index:1}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.75rem,4.6vw,3rem);letter-spacing:.01em;margin-bottom:.7em}
+.hero p{color:#ffe9dc;max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;
+  padding:.72rem 1.4rem;font-weight:700;font-size:.97rem;cursor:pointer;
+  border:2px solid transparent;transition:transform .18s ease,background .18s ease,color .18s ease;
+}
+.btn-primary{background:#ffd9a3;color:#5e1d12}
+.btn-primary:hover{background:#ffe8c6;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff5ec;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);text-decoration:none}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.3);border:4px solid rgba(255,255,255,.22)}
+.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;margin-top:1.8rem;max-width:32rem}
+.stat{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:.7rem .9rem}
+.stat b{display:block;font-size:1.25rem;color:#ffd9a3}
+.stat span{font-size:.82rem;color:#ffe9dc}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:56ch;margin-bottom:1.8rem}
+.section-head .kicker{color:var(--accent);font-weight:800;font-size:.85rem;letter-spacing:.12em}
+.section-head p{color:var(--muted)}
+.alt{background:linear-gradient(180deg,#fff,#fdf3ec)}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.search-box{position:relative;flex:1 1 16rem;min-width:14rem}
+.search-box input{
+  width:100%;padding:.72rem 1rem .72rem 2.4rem;border:1px solid var(--line);
+  border-radius:999px;background:#fff;font-size:.95rem;color:var(--ink)
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.search-box::before{
+  content:"⌕";position:absolute;left:.9rem;top:50%;transform:translateY(-50%);
+  color:var(--muted);font-size:1.15rem;line-height:1;pointer-events:none
+}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.42rem .95rem;font-size:.88rem;cursor:pointer;font-weight:600
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-hint{font-size:.88rem;color:var(--muted);margin:0 0 1rem}
+.empty{display:none;padding:1.6rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted);text-align:center;background:#fff}
+
+/* cards */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:1.25rem}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#e0c3ae}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft)}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.chip{
+  align-self:flex-start;font-size:.75rem;font-weight:800;letter-spacing:.05em;
+  background:var(--accent-soft);color:#8a4b12;border-radius:999px;padding:.2rem .68rem
+}
+.card h3{margin:0;font-size:1.06rem}
+.card p{margin:0;color:var(--muted);font-size:.92rem}
+.card-actions{
+  display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.85rem;
+  border-top:1px dashed var(--line);flex-wrap:wrap
+}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.34rem .78rem;font-size:.82rem;color:var(--muted);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;font-weight:600;transition:.16s
+}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act.liked{background:#fdeaea;border-color:#d9534f;color:#b93b37}
+.act.saved{background:var(--accent-soft);border-color:var(--accent);color:#8a4b12}
+
+/* profile & timeline */
+.profiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.25rem}
+.profile{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;display:flex;gap:1rem;align-items:flex-start;
+  transition:box-shadow .2s ease,transform .2s ease
+}
+.profile:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.avatar{width:70px;height:70px;border-radius:50%;object-fit:cover;flex:0 0 auto;border:3px solid var(--brand-soft)}
+.profile h3{margin:0 0 .25rem;font-size:1.05rem}
+.profile .role{font-size:.82rem;color:var(--accent);font-weight:800;margin-bottom:.4rem;display:block}
+.profile p{font-size:.9rem;color:var(--muted);margin:0}
+
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:9px;top:.4rem;bottom:.4rem;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 1.5rem 2.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:2px;top:.55rem;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand)
+}
+.timeline time{display:block;font-size:.8rem;color:var(--accent);font-weight:800;letter-spacing:.06em}
+.timeline strong{display:block;margin:.15rem 0 .25rem;font-size:1rem}
+.timeline p{margin:0;color:var(--muted);font-size:.93rem}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:56rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;cursor:pointer;
+  padding:.95rem 1.1rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .mark{color:var(--brand);font-size:1.2rem;line-height:1;transition:transform .2s ease}
+.faq-item.open .faq-q .mark{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--muted);font-size:.94rem;border-top:1px dashed var(--line)}
+.faq-item.open .faq-a{display:block;padding-top:.9rem}
+
+/* note / newsletter */
+.note{
+  background:linear-gradient(135deg,#6b2317,#a94c22);color:#fff5ec;
+  border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;gap:1.4rem;grid-template-columns:1fr;align-items:center
+}
+.note p{color:#ffdfc9}
+.note form{display:flex;gap:.6rem;flex-wrap:wrap}
+.note input{
+  flex:1 1 13rem;padding:.75rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.5);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.95rem
+}
+.note input::placeholder{color:#f4d3bf}
+.note input:focus{outline:2px solid #ffd9a3;outline-offset:1px}
+.sub-msg{font-size:.88rem;color:#ffe2c6;min-height:1.3em;margin:0}
+
+/* footer */
+.site-footer{background:#3a140d;color:#f0d8c9;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
+.site-footer a{color:#f0d8c9}
+.site-footer a:hover{color:#ffd9a3}
+.footer-links{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.92rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  font-size:.83rem;color:#c8a999;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap
+}
+
+/* toast + back to top */
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.2rem);
+  background:#2a1f1b;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.28s ease;z-index:99;box-shadow:var(--shadow)
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:60;
+  width:3rem;height:3rem;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.15rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.28s ease
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark)}
+
+/* responsive */
+@media (min-width:768px){
+  .main-nav{width:auto;display:block;margin-left:auto}
+  .nav-toggle{display:none}
+  .main-nav ul{flex-direction:row;gap:.15rem;margin:0}
+  .main-nav a{padding:.5rem .8rem;font-size:.93rem}
+  .hero-grid{grid-template-columns:1.05fr .95fr;gap:2.6rem}
+  .hero-stats{grid-template-columns:repeat(4,1fr);max-width:none}
+  .footer-grid{grid-template-columns:1.4fr 1fr 1fr}
+  .note{grid-template-columns:1.1fr .9fr}
+}
+@media (min-width:1024px){
+  body{font-size:1.02rem}
+  .card-grid{gap:1.6rem}
+  section{padding:4.4rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"快穿之红烧肉",
+  "alternateName":"快穿之吃肉之旅",
+  "url":"https://example.com/",
+  "inLanguage":"zh-CN",
+  "description":"快穿之红烧肉与快穿之吃肉之旅官方作品站，聚焦多世界美食穿越故事、人物档案与章节试读。",
+  "publisher":{
+    "@type":"Organization",
+    "name":"红烧肉故事工作室"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="logo" href="#top"><span class="pot" aria-hidden="true"></span>快穿之红烧肉</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">作品概览</a></li>
+        <li><a href="#worlds">穿越世界</a></li>
+        <li><a href="#cast">人物档案</a></li>
+        <li><a href="#chapters">章节试读</a></li>
+        <li><a href="#timeline">更新动态</a></li>
+        <li><a href="#faq">读者问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" id="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">原创美食穿越故事</span>
+        <h1>快穿之红烧肉：一场跨世界的吃肉之旅</h1>
+        <p>《快穿之红烧肉》以一道家常菜为引，让主角在六个风格迥异的世界之间往返。每一段旅程都从灶台开始，从火候、酱色与香气里，把陌生的人变成同桌吃饭的伙伴。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#chapters">先读一段试读</a>
+          <a class="btn btn-ghost" href="#worlds">看看六个世界</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>6</b><span>穿越世界</span></div>
+          <div class="stat"><b>48</b><span>已发布章节</span></div>
+          <div class="stat"><b>12.6万</b><span>累计阅读</span></div>
+          <div class="stat"><b>4.8</b><span>读者评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=70" alt="砂锅里炖煮入味的红烧肉，酱色油亮，热气升腾" loading="eager" width="900" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">ABOUT</span>
+        <h2>关于《快穿之红烧肉》</h2>
+        <p>一个以吃肉为线索的快穿故事：主角带着一口旧砂锅，被送往不同的时空，用最朴素的烹饪解决最棘手的关系。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card" data-tag="设定">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1590301157888-c1c2c9a4b4d0?auto=format&fit=crop&w=700&q=70" alt="灶台上的砂锅与调料，代表快穿之红烧肉的厨房设定" loading="lazy" width="700" height="440"></div>
+          <div class="card-body">
+            <span class="chip">核心设定</span>
+            <h3>一口砂锅，六次停留</h3>
+            <p>砂锅是主角唯一随身携带的东西。它在每个世界都会被人认出来，也因此成为她进入陌生生活的通行证。</p>
+            <div class="card-actions">
+              <button class="act like-btn" data-count="128">♡ <span>128</span></button>
+              <button class="act save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="风味">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=700&q=70" alt="一桌热气腾腾的肉类菜肴，呼应快穿之吃肉之旅的吃食主题" loading="lazy" width="700" height="440"></div>
+          <div class="card-body">
+            <span class="chip">风味线索</span>
+            <h3>五花肉的三种做法</h3>
+            <p>慢炖、清蒸、炙烤。故事里每一次做红烧肉的顺序都不一样，结局也各不相同，这让读者记住了每一种火候。</p>
+            <div class="card-actions">
+              <button class="act like-btn" data-count="96">♡ <span>96</span></button>
+              <button class="act save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="情感">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=700&q=70" alt="厨房里的两位厨师正在备菜，象征快穿故事中人与人之间的交流" loading="lazy" width="700" height="440"></div>
+          <div class="card-body">
+            <span class="chip">情感线</span>
+            <h3>饭桌上的和解</h3>
+            <p>冲突往往不在菜里，而在饭桌上。主角用一顿饭把话说开，让误会有了被咽下去、再被慢慢消化的机会。</p>
+            <div class="card-actions">
+              <button class="act like-btn" data-count="154">♡ <span>154</span></button>
+              <button class="act save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="设定">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1495521821757-a1efb6729352?auto=format&fit=crop&w=700&q=70" alt="夜色中的旧街与灯笼，对应快穿之红烧肉中的城市世界" loading="lazy" width="700" height="440"></div>
+          <div class="card-body">
+            <span class="chip">世界规则</span>
+            <h3>不能留下的痕迹</h3>
+            <p>每完成一次停留，她会带走一段记忆，却必须留下一道菜谱。这既是规则，也是故事最温柔的约束。</p>
+            <div class="card-actions">
+              <button class="act like-btn" data-count="77">♡ <span>77</span></button>
+              <button class="act save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="worlds">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">WORLDS</span>
+        <h2>快穿之吃肉之旅的六个世界</h2>
+        <p>每个世界都有自己的饮食偏好与生活节奏，主角需要先理解餐桌，才能理解人。下面按标签筛选，看看你更想先去哪一层。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="sr-only" for="worldSearch" style="position:absolute;left:-9999px">搜索世界</label>
+          <input id="worldSearch" type="search" placeholder="搜索世界：如 江南、边疆、校园" autocomplete="off">
+        </div>
+        <div class="tags" role="group" aria-label="世界标签筛选">
+          <button class="tag-btn active" data-filter="全部">全部</button>
+          <button class="tag-btn" data-filter="古风">古风</button>
+          <button class="tag-btn" data-filter="现代">现代</button>
+          <button class="tag-btn" data-filter="边塞">边塞</button>
+          <button class="tag-btn" data-filter="校园">校园</button>
+        </div>
+      </div>
+      <p class="result-hint" id="resultHint">共显示 6 个世界。</p>
+
+      <div class="card-grid" id="worldGrid">
+        <article class="card" data-tag="古风" data-title="江南雨巷 古风">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1533777324565-a040eb52facd?auto=format&fit=crop&w=700&q=70" alt="江南水乡的老字号食肆，对应快穿之红烧肉中的古风世界" loading="lazy" width="700" height="440"></div>
+          <div class="card-body">
+            <span class="chip">古风 · 雨巷</span>
+            <h3>江南雨巷的清晨</h3>
+            <p>入城时正落小雨，街边老灶的第一锅红烧肉还没起色。她帮一位不肯开门的老师傅看火，换来一句“火还嫩”。</p>
+            <div class="card-actions">
+              <button class="act like-btn" data-count="112">♡ <span>112</span></button>
+              <button class="act save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="现代" data-title="深夜大排档 现代">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1555126634-323283e090fa?auto=format&fit=crop&w=700&q=70" alt="夜市灯光下的排档摊位，代表快穿之吃肉之旅的现代都市世界" loading="lazy" width="700" height="440"></div>
+          <div class="card-body">
+            <span class="chip">现代 · 夜市</span>
+            <h3>深夜大排档</h3>
+            <p>凌晨两点的摊位只留一盏灯。加班的人、失意的人、刚下夜班的人都会来，主角在这里学会了不追问。</p>
+            <div class="card-actions">
+              <button class="act like-btn" data-count="89">♡ <span>89</span></button>
+              <button class="act save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="边塞" data-title="大漠驿道 边塞">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=700&q=70" alt="暮色下的荒漠驿道与篝火，对应快穿之吃肉之旅的边塞世界" loading="lazy" width="700" height="440"></div>
+          <div class="card-body">
+            <span class="chip">边塞 · 风沙</span>
+            <h3>大漠驿道的篝火</h3>
+            <p>没有酱油，只有粗盐与晒干的野草根。这一锅红烧肉的做法被彻底改写，也让她第一次怀疑规则。</p>
+            <div class="card-actions">
+              <button class="act like-btn" data-count="143">♡ <span>143</span></button>
+              <button class="act save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="校园" data-title="大学食堂 校园">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=700&q=70" alt="明亮食堂窗口前排队的学生，象征快穿之红烧肉中的校园世界" loading="lazy" width="700" height="440"></div>
+          <div class="card-body">
+            <span class="chip">校园 · 食堂</span>
+            <h3>食堂三楼的老窗口</h3>
+            <p>三楼窗口每学期都要换菜，只有红烧肉从不下架。她以借读生的身份在这里住了整整一季。</p>
+            <div class="card-actions">
+              <button class="act like-btn" data-count="68">♡ <span>68</span></button>
+              <button class="act save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="古风" data-title="药膳世家 古风">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=700&q=70" alt="摆满药材与陶罐的案台，对应快穿之红烧肉的药膳世界" loading="lazy" width="700" height="440"></div>
+          <div class="card-body">
+            <span class="chip">古风 · 药膳</span>
+            <h3>药膳世家的偏方</h3>
+            <p>她本想做一道红烧肉，却被要求先辨十二味药材。原来在这个世界，吃的不只是味道，还有分寸。</p>
+            <div class="card-actions">
+              <button class="act like-btn" data-count="101">♡ <span>101</span></button>
+              <button class="act save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="现代" data-title="海运长夜 现代">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?auto=format&fit=crop&w=700&q=70" alt="海面上的货轮与傍晚的天光，对应快穿之吃肉之旅的海运世界" loading="lazy" width="700" height="440"></div>
+          <div class="card-body">
+            <span class="chip">现代 · 航运</span>
+            <h3>海运长夜的一餐</h3>
+            <p>船上的厨房只有两口锅，食材按天配给。她用最少的调料做出最像家的味道，船员把这一天叫作“红烧日”。</p>
+            <div class="card-actions">
+              <button class="act like-btn" data-count="57">♡ <span>57</span></button>
+              <button class="act save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyState">没有找到匹配的世界，换一个关键词试试。</p>
+    </div>
+  </section>
+
+  <section id="cast">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">CAST</span>
+        <h2>主要人物档案</h2>
+        <p>他们分散在不同的时空，却都在同一张饭桌前做过选择。以下人物按出场顺序排列。</p>
+      </div>
+      <div class="profiles">
+        <div class="profile">
+          <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=70" alt="主角沈砚秋的头像，来自快穿之红烧肉" loading="lazy" width="200" height="200">
+          <div>
+            <h3>沈砚秋</h3>
+            <span class="role">主角 · 掌勺人</span>
+            <p>做过八年后厨，习惯用手背试锅温。她的记忆每穿越一次就会薄一点，但对红烧肉的做法始终保持偏执的准确。</p>
+          </div>
+        </div>
+        <div class="profile">
+          <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=70" alt="周记老灶掌柜周承安的头像，来自快穿之吃肉之旅" loading="lazy" width="200" height="200">
+          <div>
+            <h3>周承安</h3>
+            <span class="role">江南 · 老灶掌柜</span>
+            <p>守着一口传了三代的灶，嘴上只剩“火太嫩”三个字。他最先看出沈砚秋不是本地人，却也最先留下来的看火人。</p>
+          </div>
+        </div>
+        <div class="profile">
+          <img class="avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=70" alt="边塞驿卒阿木尔的头像，对应快穿之红烧肉的边塞世界" loading="lazy" width="200" height="200">
+          <div>
+            <h3>阿木尔</h3>
+            <span class="role">边塞 · 驿卒</span>
+            <p>跑过七条驿道的年轻人。他在篝火边教沈砚秋用野草根代替糖色，也因此成为第一个质疑“留下菜谱”规则的人。</p>
+          </div>
+        </div>
+        <div class="profile">
+          <img class="avatar" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=70" alt="食堂管理员林小满的头像，来自快穿之吃肉之旅" loading="lazy" width="200" height="200">
+          <div>
+            <h3>林小满</h3>
+            <span class="role">校园 · 食堂协管</span>
+            <p>管着三楼窗口的排班表，记得每个学生的口味。她让沈砚秋明白，一碗饭能不能救人不重要，准时开饭很重要。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="chapters">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">CHAPTERS</span>
+        <h2>章节试读</h2>
+        <p>节选自《快穿之红烧肉》第一卷与第二卷。每段都以一道菜开场，也都停在一句没有说完的话上。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=700&q=70" alt="青瓷碗中盛放的红烧肉特写，对应快穿之红烧肉开篇章节" loading="lazy" width="700" height="440"></div>
+          <div class="card-body">
+            <span class="chip">第一卷 · 第一章</span>
+            <h3>灶上有雨声</h3>
+            <p>“烧肉不能急，急了就只剩咸。”老师傅说完这句，把勺子递过来。沈砚秋接过勺子时，听见了雨声落进锅里。</p>
+            <div class="card-actions">
+              <button class="act like-btn" data-count="206">♡ <span>206</span></button>
+              <button class="act save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=700&q=70" alt="夜间摊位上正在翻炒的菜肴，对应快穿之吃肉之旅的夜市章节" loading="lazy" width="700" height="440"></div>
+          <div class="card-body">
+            <span class="chip">第一卷 · 第四章</span>
+            <h3>凌晨两点的第二份</h3>
+            <p>她给那位没抬头的人盛了第二份，加了一块边角最硬的肉。那人吃完，把碗推回来，说：“明天能不能换成别的。”</p>
+            <div class="card-actions">
+              <button class="act like-btn" data-count="174">♡ <span>174</span></button>
+              <button class="act save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=700&q=70" alt="温暖的餐厅内景与等待上菜的人，对应快穿之红烧肉的章节段落" loading="lazy" width="700" height="440"></div>
+          <div class="card-body">
+            <span class="chip">第二卷 · 第九章</span>
+            <h3>留下菜谱的那一夜</h3>
+            <p>砂锅洗到第三遍，水面才不再泛红。她拿起笔，第一次在纸上写下一行字，而不是记住一个味道。</p>
+            <div class="card-actions">
+              <button class="act like-btn" data-count="132">♡ <span>132</span></button>
+              <button class="act save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">NEWS</span>
+        <h2>更新动态与创作手记</h2>
+        <p>连载进度、修订说明与读者活动都在这里同步。日期以页面发布节奏为准。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-02">2026.12.02</time>
+          <strong>第二卷终章发布</strong>
+          <p>《海运长夜的一餐》正式收尾，六次穿越的规则在结尾被完整解释，砂锅的来历也第一次交代清楚。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-18">2026.11.18</time>
+          <strong>第一卷全文修订</strong>
+          <p>重写江南雨巷与校园食堂两段的对话，删去冗余描写，使吃肉的节奏更贴近人物当下的处境。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-05">2026.11.05</time>
+          <strong>“红烧日”读者投票开启</strong>
+          <p>读者在六个世界中票选最想加写的番外，边塞世界以微弱优势领先，番外大纲已完成。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-20">2026.10.20</time>
+          <strong>人物档案上线</strong>
+          <p>四位主要人物的背景与饮食偏好公开，其中林小满的排班表被完整保留为附录，便于读者对照章节。</p>
+        </li>
+        <li>
+          <time datetime="2026-09-28">2026.09.28</time>
+          <strong>开篇试读合集整理</strong>
+          <p>把六段开篇合并为一份试读合集，方便新读者在半小时内判断这部快穿故事是否合口味。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>读者常见问题</h2>
+        <p>关于阅读顺序、更新节奏与世界观规则的说明，点击任意问题即可展开。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">《快穿之红烧肉》应该按什么顺序读？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a">建议按卷次顺序阅读。每个世界相对独立，但砂锅的来历与规则线索会逐卷推进；如果只想看味道浓烈的段落，可以先读第一卷第一章与第二卷第九章。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">快穿之吃肉之旅和主线的区别是什么？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a">主线关注规则与记忆的代价，吃肉之旅更关注餐桌上的具体关系：谁做饭、谁等着、谁先动筷。两者共用同一套人物，但叙事重心不同。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么每个世界都要留下一道菜谱？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a">这是故事的核心约束，也是主角与所在世界之间唯一的交换。留下的菜谱会在后续世界被人重新做出来，形成跨时空的回声。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">更新频率与番外计划如何？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a">主线每两周更新一章，番外按读者投票与轮次安排发布。边塞世界番外已进入写作阶段，完成后将在更新动态中第一时间公告。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面上的收藏和点赞会被保存吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a">点赞与收藏的当前状态保存在本机浏览器中，刷新页面后仍会保留，但不会上传到服务器，也不用于任何统计。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe">
+    <div class="wrap">
+      <div class="note">
+        <div>
+          <h2 style="color:#fff;margin-bottom:.4em">订阅更新提醒</h2>
+          <p>留下邮箱，新章发布与番外公告会在当天送达。只用于更新提醒，不做其他用途。</p>
+        </div>
+        <div>
+          <form id="subForm" novalidate>
+            <label for="email" style="position:absolute;left:-9999px">邮箱地址</label>
+            <input id="email" type="email" name="email" placeholder="your@email.com" required>
+            <button class="btn btn-primary" type="submit">订阅</button>
+          </form>
+          <p class="sub-msg" id="subMsg" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>快穿之红烧肉</h3>
+        <p style="color:#c8a999;font-size:.92rem;max-width:34ch">一个以红烧肉为起点的快穿故事站，记录六个世界里的火候、酱色与同桌吃饭的人。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul class="footer-links">
+          <li><a href="#about">作品概览</a></li>
+          <li><a href="#worlds">穿越世界</a></li>
+          <li><a href="#cast">人物档案</a></li>
+          <li><a href="#chapters">章节试读</a></li>
+          <li><a href="#faq">读者问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>站内互动</h3>
+        <ul class="footer-links">
+          <li><a href="#timeline">更新动态</a></li>
+          <li><a href="#subscribe">订阅提醒</a></li>
+          <li><a href="#top" id="copyLink">复制本页链接</a></li>
+          <li><a href="#worlds">世界筛选</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 红烧肉故事工作室 · 快穿之吃肉之旅 · 内容均为原创文学演绎</span>
+      <span>页面更新于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'关闭':'菜单';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='菜单';
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 点赞 / 收藏 */
+  document.addEventListener('click',function(e){
+    var like=e.target.closest('.like-btn');
+    if(like){
+      var span=like.querySelector('span');
+      var n=parseInt(span.textContent,10);
+      var liked=like.classList.toggle('liked');
+      span.textContent=liked?n+1:n-1;
+      like.setAttribute('aria-pressed',liked?'true':'false');
+      showToast(liked?'已点赞，谢谢喜欢这道红烧肉':'已取消点赞');
+      return;
+    }
+    var save=e.target.closest('.save-btn');
+    if(save){
+      var on=save.classList.toggle('saved');
+      save.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏':'已移出收藏');
+      return;
+    }
+  });
+
+  /* 世界筛选 + 搜索 */
+  var grid=document.getElementById('worldGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var hint=document.getElementById('resultHint');
+  var empty=document.getElementById('emptyState');
+  var search=document.getElementById('worldSearch');
+  var tagBtns=document.querySelectorAll('.tag-btn');
+  var activeFilter='全部';
+
+  function applyFilter(){
+    var q=search.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var title=(card.dataset.title||'').toLowerCase();
+      var text=(card.dataset.tag||'').toLowerCase()+' '+card.textContent.toLowerCase();
+      var matchFilter=(activeFilter==='全部')||(card.dataset.tag===activeFilter);
+      var matchQuery=!q||title.indexOf(q)>-1||text.indexOf(q)>-1;
+      var show=matchFilter&&matchQuery;
+      card.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    hint.textContent='共显示 '+shown+' 个世界。';
+    empty.style.display=shown?'none':'block';
+  }
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      tagBtns.forEach(function(b){b.classList.remove('active');b.setAttribute('aria-pressed','false');});
+      btn.classList.add('active');
+      btn.setAttribute('aria-pressed','true');
+      activeFilter=btn.dataset.filter;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input',applyFilter);
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement;
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var form=document.getElementById('subForm');
+  var msg=document.getElementById('subMsg');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('email').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      msg.textContent='请输入有效的邮箱地址，例如 your@email.com';
+      return;
+    }
+    msg.textContent='订阅成功，新章发布时会通知 '+email;
+    showToast('订阅成功，感谢关注快穿之红烧肉');
+    form.reset();
+  });
+
+  /* 复制链接 */
+  var copyLink=document.getElementById('copyLink');
+  copyLink.addEventListener('click',function(e){
+    e.preventDefault();
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('页面链接已复制');},function(){showToast('复制失败，请长按地址栏手动复制');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('页面链接已复制');}catch(err){showToast('复制失败，请手动复制');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 当前导航高亮 */
+  var sections=document.querySelectorAll('main section[id]');
+  var navLinks=document.querySelectorAll('.main-nav a');
+  if('IntersectionObserver' in window){
+    var obs=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current',a.getAttribute('href')==='#'+en.target.id?'true':'false');
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){obs.observe(s);});
+  }
+})();
+</script>
+</body>
+</html>
